@@ -1,31 +1,31 @@
 {
-  "last_updated": "2026-12-09 13:58:50",
+  "last_updated": "2026-12-10 16:12:27",
   "total_news_scanned": 160,
   "red_flags_detected": 1,
-  "catalysts_detected": 1,
+  "catalysts_detected": 0,
   "system_verdict": "CẢNH BÁO (1 MÃ RỦI RO BẤT THƯỜNG)",
   "symbols_sentiment": {
     "FPT": {
       "symbol": "FPT",
-      "news_count": 3,
+      "news_count": 2,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Niềm vui liên tiếp đến với Chủ tịch FPT Trương Gia Bình",
+      "latest_headline": "Nữ giảng viên FPT được trao Huân chương Lao động hạng Nhất: Giành hơn 10 huy chương vàng, vô địch cả châu Á và thế giới",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
         {
-          "title": "Niềm vui liên tiếp đến với Chủ tịch FPT Trương Gia Bình",
-          "date": "Wed, 09 Dec 26 00:06:00 +0700",
-          "source": "CafeF Thị Trường",
+          "title": "Nữ giảng viên FPT được trao Huân chương Lao động hạng Nhất: Giành hơn 10 huy chương vàng, vô địch cả châu Á và thế giới",
+          "date": "Thu, 10 Dec 26 07:27:00 +0700",
+          "source": "CafeF Doanh Nghiệp (CBTT)",
           "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/niem-vui-lien-tiep-den-voi-chu-tich-fpt-truong-gia-binh-188261208235256991.chn"
+          "link": "https://cafef.vn/nu-giang-vien-fpt-duoc-trao-huan-chuong-lao-dong-hang-nhat-gianh-hon-10-huy-chuong-vang-vo-dich-ca-chau-a-va-the-gioi-188261210071708642.chn"
         },
         {
           "title": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
@@ -35,15 +35,6 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-188261209153105608.chn"
-        },
-        {
-          "title": "Một tập đoàn bảo hiểm liên tiếp mua vào cổ phiếu FPT, giá trị đầu tư tăng gần 4 lần sau 9 tháng, tạm lỗ hơn 2,5 tỷ đồng",
-          "date": "Wed, 09 Dec 26 08:05:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/mot-tap-doan-bao-hiem-lien-tiep-mua-vao-co-phieu-fpt-gia-tri-dau-tu-tang-gan-4-lan-sau-9-thang-tam-lo-hon-25-ty-dong-188261209080709518.chn"
         }
       ]
     },
@@ -62,54 +53,16 @@
     },
     "VCB": {
       "symbol": "VCB",
-      "news_count": 4,
+      "news_count": 0,
       "net_sentiment": 0.0,
-      "status": "THÔNG TIN ỔN ĐỊNH",
+      "status": "THÔNG TIN BÌNH ỔN",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Vietcombank mất 230.000 tỷ vốn hóa sau 11 tháng",
+      "latest_headline": "Không có thông tin bất thường gần đây",
       "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Duy trì tỷ trọng khuyến nghị",
-      "sentiment_multiplier": 1.0,
-      "related_news": [
-        {
-          "title": "Vietcombank mất 230.000 tỷ vốn hóa sau 11 tháng",
-          "date": "Tue, 08 Dec 26 19:07:00 +0700",
-          "source": "CafeF Thị Trường",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/vietcombank-mat-230000-ty-von-hoa-sau-11-thang-188261208190808509.chn"
-        },
-        {
-          "title": "Vietcombank đã chi gần 700 tỷ đồng mua cổ phần một ngân hàng lớn",
-          "date": "Wed, 09 Dec 26 00:29:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/vietcombank-da-chi-gan-700-ty-dong-mua-co-phan-mot-ngan-hang-lon-188261208223057134.chn"
-        },
-        {
-          "title": "Sau Vietcombank, MB, BIDV và SHB, những ngân hàng nào có kế hoạch phát hành riêng lẻ?",
-          "date": "Tue, 08 Dec 26 12:06:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/sau-vietcombank-mb-bidv-va-shb-nhung-ngan-hang-nao-co-ke-hoach-phat-hanh-rieng-le-188261208110745225.chn"
-        },
-        {
-          "title": "VCBNeo ứng dụng công nghệ, nâng cao năng lực quản trị",
-          "date": "Tue, 08 Dec 2026 08:00:00 +0700",
-          "source": "VnExpress Kinh Doanh",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://vnexpress.net/vcbneo-ung-dung-cong-nghe-nang-cao-nang-luc-quan-tri-5153368.html"
-        }
-      ]
+      "action_desc": "Duy trì khuyến nghị định lượng gốc",
+      "sentiment_multiplier": 1.0
     },
     "MBB": {
       "symbol": "MBB",
@@ -126,17 +79,35 @@
     },
     "TCB": {
       "symbol": "TCB",
-      "news_count": 2,
+      "news_count": 3,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Ngày 9/12, gửi dưới 100 triệu đồng kỳ hạn 36 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "latest_headline": "Ngày 10/12, gửi dưới 100 triệu đồng kỳ hạn 1 năm tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
+        {
+          "title": "Ngày 10/12, gửi dưới 100 triệu đồng kỳ hạn 1 năm tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "date": "Thu, 10 Dec 26 22:47:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/ngay-10-12-gui-duoi-100-trieu-dong-ky-han-1-nam-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-18826121022484866.chn"
+        },
+        {
+          "title": "Techcombank mở rộng Merchant, kết nối hộ kinh doanh với hệ sinh thái tăng trưởng toàn diện",
+          "date": "Thu, 10 Dec 26 20:30:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/techcombank-mo-rong-merchant-ket-noi-ho-kinh-doanh-voi-he-sinh-thai-tang-truong-toan-dien-188261209210844226.chn"
+        },
         {
           "title": "Ngày 9/12, gửi dưới 100 triệu đồng kỳ hạn 36 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
           "date": "Wed, 09 Dec 26 16:58:00 +0700",
@@ -145,48 +116,48 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/ngay-9-12-gui-duoi-100-trieu-dong-ky-han-36-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261209165941275.chn"
-        },
-        {
-          "title": "Sau Vietcombank, MB, BIDV và SHB, những ngân hàng nào có kế hoạch phát hành riêng lẻ?",
-          "date": "Tue, 08 Dec 26 12:06:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/sau-vietcombank-mb-bidv-va-shb-nhung-ngan-hang-nao-co-ke-hoach-phat-hanh-rieng-le-188261208110745225.chn"
         }
       ]
     },
     "ACB": {
       "symbol": "ACB",
       "news_count": 4,
-      "net_sentiment": -0.5,
-      "status": "CẢNH BÁO BẤT THƯỜNG (RED FLAG)",
-      "status_badge": "neg-danger",
-      "has_red_flag": true,
+      "net_sentiment": 0.0,
+      "status": "THÔNG TIN ỔN ĐỊNH",
+      "status_badge": "neutral",
+      "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Xử phạt Chứng khoán ACB",
-      "re_eval_action": "VETO_REJECT",
-      "action_desc": "Phủ quyết / Loại bỏ khẩn cấp khỏi danh mục",
-      "sentiment_multiplier": 0.0,
+      "latest_headline": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Duy trì tỷ trọng khuyến nghị",
+      "sentiment_multiplier": 1.0,
       "related_news": [
         {
-          "title": "Xử phạt Chứng khoán ACB",
-          "date": "Wed, 09 Dec 26 11:51:00 +0700",
+          "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+          "date": "Thu, 10 Dec 26 00:06:00 +0700",
           "source": "CafeF Thị Trường",
-          "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
-          "sentiment_score": -0.5,
-          "sentiment_label": "CẢNH BÁO NGUY HIỂM",
-          "link": "https://cafef.vn/xu-phat-chung-khoan-acb-188261209105741155.chn"
-        },
-        {
-          "title": "Sai phạm trong chào bán chứng quyền, ACBS phải thu hồi chứng khoán, hoàn tiền cho nhà đầu tư",
-          "date": "Wed, 09 Dec 26 11:36:00 +0700",
-          "source": "CafeF Thị Trường",
-          "category": "CÔNG BỐ THÔNG TIN ĐỊNH KỲ",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/sai-pham-trong-chao-ban-chung-quyen-acbs-phai-thu-hoi-chung-khoan-hoan-tien-cho-nha-dau-tu-188261209113443826.chn"
+          "link": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn"
+        },
+        {
+          "title": "Ngày 10/12, gửi dưới 100 triệu đồng kỳ hạn 1 năm tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "date": "Thu, 10 Dec 26 22:47:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/ngay-10-12-gui-duoi-100-trieu-dong-ky-han-1-nam-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-18826121022484866.chn"
+        },
+        {
+          "title": "Dòng thẻ nào của ACB giúp hội viên Bông Sen Vàng tích dặm, nâng hạng từ chi tiêu?",
+          "date": "Thu, 10 Dec 26 07:30:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/dong-the-nao-cua-acb-giup-hoi-vien-bong-sen-vang-tich-dam-nang-hang-tu-chi-tieu-188261209145417624.chn"
         },
         {
           "title": "Ngày 9/12, gửi dưới 100 triệu đồng kỳ hạn 36 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
@@ -196,15 +167,6 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/ngay-9-12-gui-duoi-100-trieu-dong-ky-han-36-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261209165941275.chn"
-        },
-        {
-          "title": "ACB Golf Invitational 2026 – \"Drive with Heart\": Một năm hiện thực hóa cam kết, tiếp nối hành trình kiến tạo giá trị chung",
-          "date": "Wed, 09 Dec 26 07:33:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/acb-golf-invitational-2026-drive-with-heart-mot-nam-hien-thuc-hoa-cam-ket-tiep-noi-hanh-trinh-kien-tao-gia-tri-chung-188261208223346512.chn"
         }
       ]
     },
@@ -216,19 +178,19 @@
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "SSI Research lưu ý quan trọng về diễn biến thị trường chứng khoán tháng cuối năm",
+      "latest_headline": "VN-Index bật tăng từ đáy, SSI gọi tên 11 cổ phiếu có cơ hội đón \"sóng hồi\"",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
         {
-          "title": "SSI Research lưu ý quan trọng về diễn biến thị trường chứng khoán tháng cuối năm",
-          "date": "Wed, 09 Dec 26 00:03:00 +0700",
+          "title": "VN-Index bật tăng từ đáy, SSI gọi tên 11 cổ phiếu có cơ hội đón \"sóng hồi\"",
+          "date": "Thu, 10 Dec 26 00:02:00 +0700",
           "source": "CafeF Thị Trường",
           "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/ssi-research-luu-y-quan-trong-ve-dien-bien-thi-truong-chung-khoan-thang-cuoi-nam-188261208221606893.chn"
+          "link": "https://cafef.vn/vn-index-bat-tang-tu-day-ssi-goi-ten-11-co-phieu-co-co-hoi-don-song-hoi-188261209230944592.chn"
         }
       ]
     },
@@ -247,16 +209,36 @@
     },
     "VHM": {
       "symbol": "VHM",
-      "news_count": 0,
+      "news_count": 2,
       "net_sentiment": 0.0,
-      "status": "THÔNG TIN BÌNH ỔN",
+      "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Không có thông tin bất thường gần đây",
+      "latest_headline": "Hà Nội lấy ý kiến quy hoạch công viên bách thảo - bách thú gần 420ha của Vingroup",
       "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Duy trì khuyến nghị định lượng gốc",
-      "sentiment_multiplier": 1.0
+      "action_desc": "Duy trì tỷ trọng khuyến nghị",
+      "sentiment_multiplier": 1.0,
+      "related_news": [
+        {
+          "title": "Hà Nội lấy ý kiến quy hoạch công viên bách thảo - bách thú gần 420ha của Vingroup",
+          "date": "Thu, 10 Dec 26 19:29:00 +0700",
+          "source": "CafeF Thị Trường",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/ha-noi-lay-y-kien-quy-hoach-cong-vien-bach-thao-bach-thu-gan-420ha-cua-vingroup-188261210192632076.chn"
+        },
+        {
+          "title": "Vingroup đưa 'quái vật' thép đường kính 13 m vào lòng đất TP.HCM: Cần 10.000 người, đúc 1.300 dầm bê tông để mở đường cho đoàn tàu chạy 350 km/h",
+          "date": "Thu, 10 Dec 26 16:07:00 +0700",
+          "source": "CafeF Doanh Nghiệp (CBTT)",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/vingroup-dua-quai-vat-thep-duong-kinh-13-m-vao-long-dat-tphcm-can-10000-nguoi-duc-1300-dam-be-tong-de-mo-duong-cho-doan-tau-chay-350-km-h-18826121016075397.chn"
+        }
+      ]
     },
     "MWG": {
       "symbol": "MWG",
@@ -266,72 +248,57 @@
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Chủ tịch TGDĐ Nguyễn Đức Tài: Một doanh nghiệp trẻ muốn tăng doanh thu từ 1,5 tỷ thành 15 tỷ, tôi hỏi có sẵn sàng lấy 500 triệu chia cho nhân viên không thì im lặng",
+      "latest_headline": "Làn sóng IPO có thể mang về 47,5 tỷ USD cho chứng khoán Việt Nam",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
         {
-          "title": "Chủ tịch TGDĐ Nguyễn Đức Tài: Một doanh nghiệp trẻ muốn tăng doanh thu từ 1,5 tỷ thành 15 tỷ, tôi hỏi có sẵn sàng lấy 500 triệu chia cho nhân viên không thì im lặng",
-          "date": "Wed, 09 Dec 26 12:04:00 +0700",
-          "source": "CafeF Doanh Nghiệp (CBTT)",
+          "title": "Làn sóng IPO có thể mang về 47,5 tỷ USD cho chứng khoán Việt Nam",
+          "date": "Thu, 10 Dec 2026 15:01:41 +0700",
+          "source": "VnExpress Kinh Doanh",
           "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/chu-tich-tgdd-nguyen-duc-tai-mot-doanh-nghiep-tre-muon-tang-doanh-thu-tu-15-ty-thanh-15-ty-toi-hoi-co-san-sang-lay-500-trieu-chia-cho-nhan-vien-khong-thi-im-lang-188261209100753652.chn"
+          "link": "https://vnexpress.net/lan-song-ipo-co-the-mang-ve-47-5-ty-usd-cho-chung-khoan-viet-nam-5154591.html"
         }
       ]
     },
     "MSN": {
       "symbol": "MSN",
-      "news_count": 1,
-      "net_sentiment": 0.6,
-      "status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
-      "status_badge": "pos",
-      "has_red_flag": false,
-      "has_catalyst": true,
-      "latest_headline": "Masan High-Tech Materials sắp chi thêm hơn 3.000 tỷ đồng tạm ứng cổ tức",
-      "re_eval_action": "STRONG_BUY_CATALYST",
-      "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin",
-      "sentiment_multiplier": 1.2,
-      "related_news": [
-        {
-          "title": "Masan High-Tech Materials sắp chi thêm hơn 3.000 tỷ đồng tạm ứng cổ tức",
-          "date": "Tue, 08 Dec 26 17:47:00 +0700",
-          "source": "CafeF Thị Trường",
-          "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
-          "sentiment_score": 0.6,
-          "sentiment_label": "TÍCH CỰC MẠNH",
-          "link": "https://cafef.vn/masan-high-tech-materials-sap-chi-them-hon-3000-ty-dong-tam-ung-co-tuc-188261208171532429.chn"
-        }
-      ]
-    },
-    "VNM": {
-      "symbol": "VNM",
-      "news_count": 1,
+      "news_count": 2,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Vinamilk dẫn đầu top 50 thương hiệu Việt với định giá 3,32 tỷ USD",
+      "latest_headline": "Làn sóng IPO có thể mang về 47,5 tỷ USD cho chứng khoán Việt Nam",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
         {
-          "title": "Vinamilk dẫn đầu top 50 thương hiệu Việt với định giá 3,32 tỷ USD",
-          "date": "Tue, 08 Dec 2026 15:15:00 +0700",
+          "title": "Làn sóng IPO có thể mang về 47,5 tỷ USD cho chứng khoán Việt Nam",
+          "date": "Thu, 10 Dec 2026 15:01:41 +0700",
           "source": "VnExpress Kinh Doanh",
           "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
-          "link": "https://vnexpress.net/vinamilk-dan-dau-top-50-thuong-hieu-viet-voi-dinh-gia-3-32-ty-usd-5153793.html"
+          "link": "https://vnexpress.net/lan-song-ipo-co-the-mang-ve-47-5-ty-usd-cho-chung-khoan-viet-nam-5154591.html"
+        },
+        {
+          "title": "Masan giành giải vàng Nhà tuyển dụng của năm tại Stevie Awards",
+          "date": "Thu, 10 Dec 2026 12:00:00 +0700",
+          "source": "VnExpress Kinh Doanh",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://vnexpress.net/masan-gianh-giai-vang-nha-tuyen-dung-cua-nam-tai-stevie-awards-5154588.html"
         }
       ]
     },
-    "DGC": {
-      "symbol": "DGC",
+    "VNM": {
+      "symbol": "VNM",
       "news_count": 0,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN BÌNH ỔN",
@@ -343,19 +310,52 @@
       "action_desc": "Duy trì khuyến nghị định lượng gốc",
       "sentiment_multiplier": 1.0
     },
+    "DGC": {
+      "symbol": "DGC",
+      "news_count": 1,
+      "net_sentiment": -1.0,
+      "status": "CẢNH BÁO BẤT THƯỜNG (RED FLAG)",
+      "status_badge": "neg-danger",
+      "has_red_flag": true,
+      "has_catalyst": false,
+      "latest_headline": "Thêm 10 cá nhân bị khởi tố trong vụ án tại Hóa chất Đức Giang",
+      "re_eval_action": "VETO_REJECT",
+      "action_desc": "Phủ quyết / Loại bỏ khẩn cấp khỏi danh mục",
+      "sentiment_multiplier": 0.0,
+      "related_news": [
+        {
+          "title": "Thêm 10 cá nhân bị khởi tố trong vụ án tại Hóa chất Đức Giang",
+          "date": "Thu, 10 Dec 26 22:35:00 +0700",
+          "source": "CafeF Thị Trường",
+          "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
+          "sentiment_score": -1.0,
+          "sentiment_label": "CẢNH BÁO NGUY HIỂM",
+          "link": "https://cafef.vn/them-10-ca-nhan-bi-khoi-to-trong-vu-an-tai-hoa-chat-duc-giang-188261210223310338.chn"
+        }
+      ]
+    },
     "GAS": {
       "symbol": "GAS",
-      "news_count": 1,
+      "news_count": 2,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Samsung, POSCO cạnh tranh nhà thầu Trung Quốc tại gói thầu gần 24.000 tỷ đồng xây kho LNG Vũng Áng",
+      "latest_headline": "Việt Nam có bồn chứa khí siêu lạnh 180.000 m³: Đặt trên 1.552 cọc đóng sâu 50m, dùng 30.000 m³ bê tông và 3.500 tấn thép",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
+        {
+          "title": "Việt Nam có bồn chứa khí siêu lạnh 180.000 m³: Đặt trên 1.552 cọc đóng sâu 50m, dùng 30.000 m³ bê tông và 3.500 tấn thép",
+          "date": "Thu, 10 Dec 26 00:02:00 +0700",
+          "source": "CafeF Doanh Nghiệp (CBTT)",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/viet-nam-co-bon-chua-khi-sieu-lanh-180000-m-dat-tren-1552-coc-dong-sau-50m-dung-30000-m-be-tong-va-3500-tan-thep-188261209225723397.chn"
+        },
         {
           "title": "Samsung, POSCO cạnh tranh nhà thầu Trung Quốc tại gói thầu gần 24.000 tỷ đồng xây kho LNG Vũng Áng",
           "date": "Wed, 09 Dec 26 20:34:00 +0700",
@@ -383,10 +383,12 @@
   },
   "recent_articles": [
     {
-      "title": "Ông Dương Sơn Bá bị bắt, doanh nghiệp điện vốn 5.000 tỷ đồng loạt thay Chủ tịch và Tổng Giám đốc",
-      "description": "Hai nhân sự cấp cao vừa được bổ nhiệm đều là những lãnh đạo có nhiều năm kinh nghiệm trong ngành điện.",
+      "title": "Thêm 10 cá nhân bị khởi tố trong vụ án tại Hóa chất Đức Giang",
+      "description": "Sau nhiều tháng mở rộng điều tra, tổng số bị can trong vụ án xảy ra tại Tập đoàn Hóa chất Đức Giang và các đơn vị liên quan đã tăng lên 28 người, gấp đôi so với thời điểm công bố thông tin hồi tháng 3/2026.",
       "source": "CafeF Thị Trường",
-      "symbols": [],
+      "symbols": [
+        "DGC"
+      ],
       "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
       "sentiment_score": -1.0,
       "sentiment_label": "CẢNH BÁO NGUY HIỂM",
@@ -394,16 +396,17 @@
       "is_red_flag": true,
       "is_catalyst": false,
       "triggers_found": [
-        "bị bắt"
+        "khởi tố",
+        "điều tra"
       ],
       "re_eval_action": "VETO_REJECT",
       "action_desc": "Loại bỏ / Phủ quyết lập tức khỏi danh mục (Red Flag)",
-      "link": "https://cafef.vn/ong-duong-son-ba-bi-bat-doanh-nghiep-dien-von-5000-ty-dong-loat-thay-chu-tich-va-tong-giam-doc-18826120910563228.chn",
-      "published_date": "Wed, 09 Dec 26 10:56:00 +0700"
+      "link": "https://cafef.vn/them-10-ca-nhan-bi-khoi-to-trong-vu-an-tai-hoa-chat-duc-giang-188261210223310338.chn",
+      "published_date": "Thu, 10 Dec 26 22:35:00 +0700"
     },
     {
-      "title": "Xe sang Rolls-Royce Ghost V12 tăng áp kép 6,6 lít màu độc lạ của đại gia xăng dầu đã hạ giá, muốn mua phải chấp nhận điều kiện đặc biệt",
-      "description": "Chiếc xe siêu sang sản xuất tại Anh từng được doanh nghiệp mang đi thế chấp ngân hàng hơn một năm trước khi nữ đại gia xăng dầu bị bắt.",
+      "title": "Xét xử Shark Thủy cùng đồng phạm: Vì sao hàng trăm nhân viên Egroup không bị khởi tố?",
+      "description": "Theo đại diện VKS, hàng trăm nhân viên của Egroup không bị khởi tố do chủ yếu thực hiện công việc bán hàng, hưởng lương và hoa hồng, không biết về việc nâng khống vốn.",
       "source": "CafeF Doanh Nghiệp (CBTT)",
       "symbols": [],
       "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
@@ -413,17 +416,38 @@
       "is_red_flag": true,
       "is_catalyst": false,
       "triggers_found": [
-        "bị bắt"
+        "khởi tố"
       ],
       "re_eval_action": "VETO_REJECT",
       "action_desc": "Loại bỏ / Phủ quyết lập tức khỏi danh mục (Red Flag)",
-      "link": "https://cafef.vn/xe-sang-rolls-royce-ghost-v12-tang-ap-kep-66-lit-mau-doc-la-cua-dai-gia-xang-dau-da-ha-gia-muon-mua-phai-chap-nhan-dieu-kien-dac-biet-188261208233541353.chn",
-      "published_date": "Wed, 09 Dec 26 00:02:00 +0700"
+      "link": "https://cafef.vn/xet-xu-shark-thuy-cung-dong-pham-vi-sao-hang-tram-nhan-vien-egroup-khong-bi-khoi-to-188261210095357654.chn",
+      "published_date": "Thu, 10 Dec 26 09:53:00 +0700"
     },
     {
-      "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-      "description": "Ngày 30/12/2026 tới đây, Nhựa Tiền Phong sẽ chốt danh sách cổ đông để tạm ứng cổ tức đợt 1 năm 2026 bằng tiền mặt tỷ lệ 50%.",
-      "source": "CafeF Thị Trường",
+      "title": "PVChem (PVC) điều chỉnh lịch đăng ký mua và nộp tiền chào bán 78,8 triệu cổ phiếu",
+      "description": "Tổng Công ty Hóa chất và Dịch vụ Dầu khí - CTCP (PVChem, mã chứng khoán: PVC) vừa có thông báo đính chính lịch trình thực hiện quyền mua cổ phiếu trong đợt chào bán ra công chúng cho cổ đông hiện hữu.",
+      "source": "CafeF Doanh Nghiệp (CBTT)",
+      "symbols": [
+        "PVC"
+      ],
+      "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
+      "sentiment_score": 0.7,
+      "sentiment_label": "TÍCH CỰC MẠNH",
+      "sentiment_badge": "pos",
+      "is_red_flag": false,
+      "is_catalyst": true,
+      "triggers_found": [
+        "đăng ký mua"
+      ],
+      "re_eval_action": "STRONG_BUY_CATALYST",
+      "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
+      "link": "https://cafef.vn/pvchem-pvc-dieu-chinh-lich-dang-ky-mua-va-nop-tien-chao-ban-788-trieu-co-phieu-188261210230650704.chn",
+      "published_date": "Thu, 10 Dec 26 23:06:00 +0700"
+    },
+    {
+      "title": "Đại gia Vũ Văn Tiền tiếp tục bắt tay ông lớn Trung Quốc sản xuất ô tô, robot, đưa cả ngân hàng vào cuộc chơi",
+      "description": "Sau khi khánh thành nhà máy ô tô có tổng vốn đầu tư dự kiến lên tới 23.000 tỷ đồng, các doanh nghiệp gắn với ông Vũ Văn Tiền tiếp tục mở rộng hợp tác với đối tác Trung Quốc.",
+      "source": "CafeF Doanh Nghiệp (CBTT)",
       "symbols": [],
       "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
       "sentiment_score": 0.7,
@@ -432,21 +456,37 @@
       "is_red_flag": false,
       "is_catalyst": true,
       "triggers_found": [
-        "cổ tức tiền mặt",
-        "tạm ứng cổ tức"
+        "khánh thành nhà máy"
       ],
       "re_eval_action": "STRONG_BUY_CATALYST",
       "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-      "published_date": "Wed, 09 Dec 26 15:43:00 +0700"
+      "link": "https://cafef.vn/dai-gia-vu-van-tien-tiep-tuc-bat-tay-ong-lon-trung-quoc-san-xuat-o-to-robot-dua-ca-ngan-hang-vao-cuoc-choi-188261210072800961.chn",
+      "published_date": "Thu, 10 Dec 26 07:45:00 +0700"
     },
     {
-      "title": "Tổng Giám đốc Chứng khoán APG đăng ký mua hơn 600.000 cổ phiếu",
-      "description": "Ông Trần Thiên Hà- Tổng Giám đốc của Chứng khoán APG vừa đăng ký mua vào 660.000 cổ phiếu APG nhằm mục đích tăng tỷ lệ sở hữu.",
-      "source": "CafeF Thị Trường",
-      "symbols": [
-        "APG"
+      "title": "Công an sẽ điều tra nếu phát hiện các giao dịch quét mã QR và chuyển tiền như sau",
+      "description": "Cơ quan công an đã phát cảnh giác về chiêu trò lừa đảo quét mã QR trong thanh toán online, người dân cần đặc biệt cảnh giác.",
+      "source": "CafeF Tài Chính Ngân Hàng",
+      "symbols": [],
+      "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
+      "sentiment_score": -0.7,
+      "sentiment_label": "CẢNH BÁO NGUY HIỂM",
+      "sentiment_badge": "neg-danger",
+      "is_red_flag": true,
+      "is_catalyst": false,
+      "triggers_found": [
+        "điều tra"
       ],
+      "re_eval_action": "EMERGENCY_SELL",
+      "action_desc": "Loại bỏ / Phủ quyết lập tức khỏi danh mục (Red Flag)",
+      "link": "https://cafef.vn/cong-an-se-dieu-tra-neu-phat-hien-cac-giao-dich-quet-ma-qr-va-chuyen-tien-nhu-sau-188261210145527142.chn",
+      "published_date": "Thu, 10 Dec 26 21:18:00 +0700"
+    },
+    {
+      "title": "Cổ đông Nhật nhận hơn 500 tỷ đồng cổ tức từ Nhựa Tiền Phong sau 9 năm",
+      "description": "Sau khi trở thành cổ đông lớn năm 2017, Sekisui Chemical nhận tổng cộng 543 tỷ đồng cổ tức tiền mặt từ Nhựa Tiền Phong, tính cả đợt sắp tới.",
+      "source": "VnExpress Kinh Doanh",
+      "symbols": [],
       "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
       "sentiment_score": 0.7,
       "sentiment_label": "TÍCH CỰC MẠNH",
@@ -454,13 +494,12 @@
       "is_red_flag": false,
       "is_catalyst": true,
       "triggers_found": [
-        "đăng ký mua vào",
-        "đăng ký mua"
+        "cổ tức tiền mặt"
       ],
       "re_eval_action": "STRONG_BUY_CATALYST",
       "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/tong-giam-doc-chung-khoan-apg-dang-ky-mua-hon-600000-co-phieu-188261209090545833.chn",
-      "published_date": "Wed, 09 Dec 26 09:06:00 +0700"
+      "link": "https://vnexpress.net/co-dong-nhat-nhan-hon-500-ty-dong-co-tuc-tu-nhua-tien-phong-sau-9-nam-5154507.html",
+      "published_date": "Thu, 10 Dec 2026 11:17:13 +0700"
     },
     {
       "title": "Làn sóng bán tháo hàng tỷ USD sau cú rơi của Bitcoin",
@@ -482,30 +521,11 @@
       "published_date": "Wed, 09 Dec 2026 10:58:21 +0700"
     },
     {
-      "title": "VNSteel muốn chi 339 tỷ đồng để tạm ứng cổ tức 2026",
-      "description": "VNSteel lấy ý kiến cổ đông về phương án tạm ứng cổ tức 2026 bằng tiền với tỷ lệ 5%, tương đương dự chi 339 tỷ đồng.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
-      "sentiment_score": 0.6,
-      "sentiment_label": "TÍCH CỰC MẠNH",
-      "sentiment_badge": "pos",
-      "is_red_flag": false,
-      "is_catalyst": true,
-      "triggers_found": [
-        "tạm ứng cổ tức"
-      ],
-      "re_eval_action": "STRONG_BUY_CATALYST",
-      "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/vnsteel-muon-chi-339-ty-dong-de-tam-ung-co-tuc-2026-188261209105926772.chn",
-      "published_date": "Wed, 09 Dec 26 11:51:00 +0700"
-    },
-    {
-      "title": "Masan High-Tech Materials sắp chi thêm hơn 3.000 tỷ đồng tạm ứng cổ tức",
-      "description": "Ngày 18/12/2026 tới đây, Masan High-Tech Materials sẽ chốt danh sách cổ đông để thực hiện tạm ứng cổ tức lần 2 đợt 2 năm 2026 bằng tiền mặt với tỷ lệ 27,5%.",
+      "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+      "description": "Sau khi đưa hai giàn khoan PVD VIII và PVD IX vào hoạt động, PV Drilling (PVD) dự kiến vận hành giàn PVD X từ quý II/2027. Động thái mở rộng đội giàn cùng nhu cầu khoan dầu khí gia tăng được kỳ vọng giúp lợi nhuận doanh nghiệp tăng trưởng mạnh trong hai năm tới.",
       "source": "CafeF Thị Trường",
       "symbols": [
-        "MSN"
+        "PVD"
       ],
       "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
       "sentiment_score": 0.6,
@@ -514,36 +534,17 @@
       "is_red_flag": false,
       "is_catalyst": true,
       "triggers_found": [
-        "tạm ứng cổ tức"
+        "tăng trưởng mạnh"
       ],
       "re_eval_action": "STRONG_BUY_CATALYST",
       "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/masan-high-tech-materials-sap-chi-them-hon-3000-ty-dong-tam-ung-co-tuc-188261208171532429.chn",
-      "published_date": "Tue, 08 Dec 26 17:47:00 +0700"
+      "link": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+      "published_date": "Thu, 10 Dec 26 06:36:00 +0700"
     },
     {
-      "title": "MB thành lập Văn phòng đại diện tại Singapore",
-      "description": "Ngân hàng TMCP Quân đội (MB) vừa quyết định thành lập Văn phòng đại diện tại Singapore, tiếp tục triển khai chiến lược mở rộng mạng lưới quốc tế, tăng cường kết nối với các định chế tài chính và dòng vốn nước ngoài.",
-      "source": "CafeF Tài Chính Ngân Hàng",
-      "symbols": [],
-      "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
-      "sentiment_score": 0.6,
-      "sentiment_label": "TÍCH CỰC MẠNH",
-      "sentiment_badge": "pos",
-      "is_red_flag": false,
-      "is_catalyst": true,
-      "triggers_found": [
-        "mở rộng mạng lưới"
-      ],
-      "re_eval_action": "STRONG_BUY_CATALYST",
-      "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/mb-thanh-lap-van-phong-dai-dien-tai-singapore-18826120811185349.chn",
-      "published_date": "Tue, 08 Dec 26 11:20:00 +0700"
-    },
-    {
-      "title": "Ngân hàng chuyển giao bắt buộc báo lãi hơn 1.000 tỷ, cao hơn 5 nhà băng trên sàn chứng khoán, tăng trưởng mạnh nhất 30 ngân hàng",
-      "description": "Lợi nhuận 9 tháng đầu năm 2026 của ngân hàng này tăng tới 190% so với cùng kỳ, là mức tăng trưởng cao nhất trong 30 nhà băng đã công bố kết quả kinh doanh đến hết quý 3.",
-      "source": "CafeF Tài Chính Ngân Hàng",
+      "title": "Chưa từng có: Samsung vừa chi 14,5 tỷ USD để thâu tóm môt doanh nghiệp Mỹ",
+      "description": "Động thái này cho thấy tham vọng lấn sân sang lĩnh vực hạ tầng trung tâm dữ liệu AI, thị trường đang tăng trưởng mạnh nhờ nhu cầu làm mát ngày càng bùng nổ.",
+      "source": "CafeF Doanh Nghiệp (CBTT)",
       "symbols": [],
       "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
       "sentiment_score": 0.6,
@@ -556,16 +557,14 @@
       ],
       "re_eval_action": "STRONG_BUY_CATALYST",
       "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/ngan-hang-chuyen-giao-bat-buoc-bao-lai-hon-1000-ty-cao-hon-5-nha-bang-tren-san-chung-khoan-tang-truong-manh-nhat-30-ngan-hang-188261208111341348.chn",
-      "published_date": "Tue, 08 Dec 26 11:15:00 +0700"
+      "link": "https://cafef.vn/chua-tung-co-samsung-vua-chi-145-ty-usd-de-thau-tom-mot-doanh-nghiep-my-188261210173703588.chn",
+      "published_date": "Thu, 10 Dec 26 17:36:00 +0700"
     },
     {
-      "title": "Xử phạt Chứng khoán ACB",
-      "description": "Chứng khoán ACB bị xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán.",
+      "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+      "description": "Nhựa Việt Thành bị xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán.",
       "source": "CafeF Thị Trường",
-      "symbols": [
-        "ACB"
-      ],
+      "symbols": [],
       "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
       "sentiment_score": -0.5,
       "sentiment_label": "CẢNH BÁO NGUY HIỂM",
@@ -577,8 +576,27 @@
       ],
       "re_eval_action": "EMERGENCY_SELL",
       "action_desc": "Loại bỏ / Phủ quyết lập tức khỏi danh mục (Red Flag)",
-      "link": "https://cafef.vn/xu-phat-chung-khoan-acb-188261209105741155.chn",
-      "published_date": "Wed, 09 Dec 26 11:51:00 +0700"
+      "link": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+      "published_date": "Thu, 10 Dec 26 09:59:00 +0700"
+    },
+    {
+      "title": "VIB và Ford Việt Nam ký kết hợp tác chiến lược, mở rộng giải pháp tài chính cho khách hàng mua xe",
+      "description": "Cứ 10 khách hàng vay mua xe Ford tại Việt Nam thì có khoảng 3 khách hàng lựa chọn VIB làm đối tác tài chính. Với hơn 11.300 xe Ford được tài trợ trong chưa đầy ba năm, VIB tiếp tục nâng tầm quan hệ hợp tác với Ford Việt Nam, hướng đến phát triển các giải pháp tài chính linh hoạt cho khách hàng cá nhân và doanh nghiệp.",
+      "source": "CafeF Tài Chính Ngân Hàng",
+      "symbols": [],
+      "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
+      "sentiment_score": 0.5,
+      "sentiment_label": "TÍCH CỰC MẠNH",
+      "sentiment_badge": "pos",
+      "is_red_flag": false,
+      "is_catalyst": true,
+      "triggers_found": [
+        "ký kết hợp tác"
+      ],
+      "re_eval_action": "POSITIVE_BOOST",
+      "action_desc": "Cộng điểm khuyến nghị (+15% Conviction)",
+      "link": "https://cafef.vn/vib-va-ford-viet-nam-ky-ket-hop-tac-chien-luoc-mo-rong-giai-phap-tai-chinh-cho-khach-hang-mua-xe-188261210094345598.chn",
+      "published_date": "Thu, 10 Dec 26 09:42:00 +0700"
     },
     {
       "title": "Lãi suất, tỷ giá cuối năm qua góc nhìn của các ngân hàng",
@@ -615,8 +633,8 @@
       "published_date": "Wed, 09 Dec 26 14:14:00 +0700"
     },
     {
-      "title": "'Các đại dự án thúc đẩy tăng trưởng GDP, nhưng không nên ồ ạt'",
-      "description": "Các đại dự án là động lực quan trọng cho tăng trưởng, song chuyên gia Nguyễn Xuân Thành khuyến nghị cân đối bài toán vốn và dừng những dự án kém hiệu quả.",
+      "title": "Ngân hàng thứ ba giảm lãi suất trong hai tuần",
+      "description": "Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.",
       "source": "VnExpress Kinh Doanh",
       "symbols": [],
       "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
@@ -628,63 +646,12 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://vnexpress.net/cac-dai-du-an-thuc-day-tang-truong-gdp-nhung-khong-nen-o-at-5153808.html",
-      "published_date": "Tue, 08 Dec 2026 16:52:50 +0700"
+      "link": "https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html",
+      "published_date": "Thu, 10 Dec 2026 12:40:03 +0700"
     },
     {
-      "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
-      "description": "VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.",
-      "source": "VnExpress Kinh Doanh",
-      "symbols": [],
-      "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
-      "sentiment_score": 0.1,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
-      "published_date": "Tue, 08 Dec 2026 05:59:30 +0700"
-    },
-    {
-      "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-      "description": "Tự doanh CTCK mua ròng 159 tỷ đồng trên HoSE.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-      "published_date": "Wed, 09 Dec 26 18:08:00 +0700"
-    },
-    {
-      "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-      "description": "Theo báo cáo \"Tổng quan thị trường trái phiếu doanh nghiệp\" ngày 7/12/2026 của Công ty Cổ phần Xếp hạng Tín nhiệm Đầu tư Việt Nam (VIS Rating), tổng hợp số liệu từ HNX, SSC và VIS Rating (cập nhật đến 04/12/2026), thị trường trái phiếu doanh nghiệp tháng 11/2026 ghi nhận sự bứt tốc đáng kể ở hoạt động phát hành mới lẫn thanh khoản thứ cấp, trong bối cảnh tỷ lệ chậm trả 12 tháng tiếp tục hạ nhiệt.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-      "published_date": "Wed, 09 Dec 26 16:00:00 +0700"
-    },
-    {
-      "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-      "description": "Chiều mua, VIC dẫn đầu danh sách mua ròng của khối ngoại với giá trị 167 tỷ đồng.",
+      "title": "Viconship không còn trong danh sách nắm trên 1% vốn điều lệ Eximbank",
+      "description": "Trong danh sách cổ đông năm trên 1% vốn điều lệ do Ngân hàng TMCP Xuất nhập khẩu Việt Nam (Eximbank) vừa công bố không còn xuất hiện Viconship.",
       "source": "CafeF Thị Trường",
       "symbols": [
         "VIC"
@@ -698,12 +665,12 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-      "published_date": "Wed, 09 Dec 26 15:45:00 +0700"
+      "link": "https://cafef.vn/viconship-khong-con-trong-danh-sach-nam-tren-1-von-dieu-le-eximbank-188261210192826615.chn",
+      "published_date": "Thu, 10 Dec 26 19:32:00 +0700"
     },
     {
-      "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-      "description": "Trung Nam vừa được tỉnh Vĩnh Long chấp thuận đầu tư hai dự án điện gió và điện mặt trời với tổng vốn hơn 4.123 tỷ đồng, tổng công suất thiết kế 125 MW. Trong đó, dự án điện mặt trời dự kiến vận hành thương mại vào cuối năm 2027.",
+      "title": "L14 bất ngờ đảo chiều sau khi bốc hơi 36% giá trị",
+      "description": "Sau gần một tháng chìm trong sắc đỏ, cổ phiếu L14 của CTCP Licogi 14 bất ngờ phát tín hiệu hồi phục khi liên tiếp tăng hết biên độ trong hai phiên giao dịch gần nhất, đưa thị giá trở lại vùng 13.800 đồng/cp.",
       "source": "CafeF Thị Trường",
       "symbols": [],
       "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
@@ -715,32 +682,15 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-      "published_date": "Wed, 09 Dec 26 15:40:00 +0700"
+      "link": "https://cafef.vn/l14-bat-ngo-dao-chieu-sau-khi-boc-hoi-36-gia-tri-188261210192749928.chn",
+      "published_date": "Thu, 10 Dec 26 19:31:00 +0700"
     },
     {
-      "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-      "description": "Đây là lĩnh vực có ảnh hưởng đến toàn bộ nền kinh tế trên thế giới.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-      "published_date": "Wed, 09 Dec 26 15:40:00 +0700"
-    },
-    {
-      "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-      "description": "Synergy Investing Asia Pte. Ltd., công ty con của Kokuyo đăng ký chào mua 17,56 triệu cổ phiếu TLG để nâng sở hữu vượt 65% vốn Thiên Long.",
+      "title": "Bị đòi nợ gần 3.000 tỷ đồng, Chủ tịch Bamboo Airways: 'Tôi và ông Dương Công Minh chịu trách nhiệm khoản nợ'",
+      "description": "Chủ tịch Bamboo Airways Lê Thái Sâm khẳng định nhóm cổ đông lớn gồm ông, ông Dương Công Minh và ông Doãn Hữu Đoàn sẽ chịu trách nhiệm với các khoản nợ phát sinh trong giai đoạn tham gia tái thiết hãng.",
       "source": "CafeF Thị Trường",
       "symbols": [
-        "TLG"
+        "STB"
       ],
       "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
       "sentiment_score": 0.0,
@@ -751,100 +701,15 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-      "published_date": "Wed, 09 Dec 26 15:38:00 +0700"
+      "link": "https://cafef.vn/bi-doi-no-gan-3000-ty-dong-chu-tich-bamboo-airways-toi-va-ong-duong-cong-minh-chiu-trach-nhiem-khoan-no-188261210192546091.chn",
+      "published_date": "Thu, 10 Dec 26 19:30:00 +0700"
     },
     {
-      "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-      "description": "Chứng khoán Việt Nam vừa có phiên tăng mạnh, đi ngược xu hướng điều chỉnh của nhiều thị trường lớn tại khu vực Châu Á.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-      "published_date": "Wed, 09 Dec 26 15:36:11 +0700"
-    },
-    {
-      "title": "Một doanh nghiệp dược sắp \"lì xì\" cổ đông 2.000 đồng/cổ phiếu trước Tết, duy trì chia tiền suốt hơn một thập kỷ",
-      "description": "Đây là năm thứ 11 liên tiếp doanh nghiệp thực hiện chia cổ tức bằng tiền mặt, tỷ lệ chi trả cũng là mức cao nhất.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/mot-doanh-nghiep-duoc-sap-li-xi-co-dong-2000-dong-co-phieu-truoc-tet-duy-tri-chia-tien-suot-hon-mot-thap-ky-188261209144522463.chn",
-      "published_date": "Wed, 09 Dec 26 14:45:00 +0700"
-    },
-    {
-      "title": "Một doanh nghiệp Việt đang nắm gần 40% công suất trung tâm dữ liệu cả nước vừa công bố bước tiến mới",
-      "description": "Ngay tại lễ khai trương, hạ tầng mới đã có khách hàng quy mô lớn.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/mot-doanh-nghiep-viet-dang-nam-gan-40-cong-suat-trung-tam-du-lieu-ca-nuoc-vua-cong-bo-buoc-tien-moi-188261209143615682.chn",
-      "published_date": "Wed, 09 Dec 26 14:36:00 +0700"
-    },
-    {
-      "title": "Vì sao ‘ông vua dầu ăn’ KIDO đi làm show truyền hình có Trấn Thành?",
-      "description": "Từ dầu ăn, bánh, KIDO vừa bước lên sân khấu giải trí với ‘Xin chào Thứ Bảy’, phiên bản Việt của một show truyền hình ăn khách Trung Quốc. Phía sau quyết định này có điều gì đặc biệt?",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/vi-sao-ong-vua-dau-an-kido-di-lam-show-truyen-hinh-co-tran-thanh-188261209143449284.chn",
-      "published_date": "Wed, 09 Dec 26 14:34:00 +0700"
-    },
-    {
-      "title": "Thủ tướng: Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Hoa Kỳ",
-      "description": "Thủ tướng Chính phủ cho biết, Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng với Hoa Kỳ và hai bên chuẩn bị công bố kết quả.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/thu-tuong-viet-nam-da-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-18826120914390059.chn",
-      "published_date": "Wed, 09 Dec 26 14:30:00 +0700"
-    },
-    {
-      "title": "Phó Chủ tịch muốn chi gần 50 tỷ \"gom\" cổ phiếu, đang nắm khối tài sản gần 2000 tỷ đồng",
-      "description": "Nếu giao dịch thành công, Tổng Giám đốc Đường Quảng Ngãi sẽ nâng sở hữu lên hơn 39 triệu cổ phiếu QNS.",
+      "title": "Chủ tịch Bamboo Airways Lê Thái Sâm: \"Cổ đông chính là tôi và ông Dương Công Minh sẽ chịu trách nhiệm các khoản nợ\"",
+      "description": "Trở lại ghế Chủ tịch HĐQT Bamboo Airways trong thời gian gần đây, ông Lê Thái Sâm chia sẻ với Ngày Nay về cơ cấu sở hữu của hãng, trách nhiệm với các khoản nợ và đề án tái cấu trúc mới đang được soạn thảo.",
       "source": "CafeF Thị Trường",
       "symbols": [
-        "QNS"
+        "STB"
       ],
       "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
       "sentiment_score": 0.0,
@@ -855,204 +720,16 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/pho-chu-tich-muon-chi-gan-50-ty-gom-co-phieu-dang-nam-khoi-tai-san-gan-2000-ty-dong-188261209132953885.chn",
-      "published_date": "Wed, 09 Dec 26 13:29:00 +0700"
+      "link": "https://cafef.vn/chu-tich-bamboo-airways-le-thai-sam-co-dong-chinh-la-toi-va-ong-duong-cong-minh-se-chiu-trach-nhiem-cac-khoan-no-188261210192457597.chn",
+      "published_date": "Thu, 10 Dec 26 19:30:00 +0700"
     },
     {
-      "title": "Những nút thắt pháp lý trong vụ Phở Thìn Lò Đúc: 51% vốn của ông Nguyễn Trọng Thìn nhưng ai có quyền sở hữu nhãn hiệu và nhượng quyền?",
-      "description": "Vụ việc liên quan Phở Thìn Lò Đúc đặt ra nhiều vấn đề pháp lý về tư cách thành viên doanh nghiệp của ông Nguyễn Trọng Thìn, quyền sở hữu nhãn hiệu và quyền khai thác thương mại.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/nhung-nut-that-phap-ly-trong-vu-pho-thin-lo-duc-51-von-cua-ong-nguyen-trong-thin-nhung-ai-co-quyen-so-huu-nhan-hieu-va-nhuong-quyen-188261209113208767.chn",
-      "published_date": "Wed, 09 Dec 26 13:23:00 +0700"
-    },
-    {
-      "title": "Dòng tiền bất ngờ đổ bộ vào một nhóm cổ phiếu \"hot\", chuyện gì đang xảy ra?",
-      "description": "Nhịp bật diễn ra sau một tháng cổ phiếu chứng khoán đồng loạt mất giá, với nhiều mã giảm khoảng 10–15%.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/dong-tien-bat-ngo-do-bo-vao-mot-nhom-co-phieu-hot-chuyen-gi-dang-xay-ra-188261209120324155.chn",
-      "published_date": "Wed, 09 Dec 26 12:30:00 +0700"
-    },
-    {
-      "title": "Chứng khoán Rồng Việt đạt Top 10 Báo cáo thường niên tốt nhất tại VLCA 2026",
-      "description": "Ngày 04/12/2026, tại Lễ trao giải Cuộc bình chọn Doanh nghiệp niêm yết năm 2026, CTCP Chứng khoán Rồng Việt (HOSE: VDS) được vinh danh trong Top 10 Báo cáo thường niên tốt nhất (nhóm Tài chính).",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/chung-khoan-rong-viet-dat-top-10-bao-cao-thuong-nien-tot-nhat-tai-vlca-2026-188261209114208775.chn",
-      "published_date": "Wed, 09 Dec 26 12:00:00 +0700"
-    },
-    {
-      "title": "Cổ đông một doanh nghiệp lớn sắp nhận hơn 1.000 tỷ đồng tiền cổ tức",
-      "description": "Mức tạm ứng 50% bằng tiền mặt lần này sẽ cao hơn đáng kể so với những đợt chi trả trước, đồng thời là một trong những đợt phân phối lợi nhuận lớn của doanh nghiệp.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/co-dong-mot-doanh-nghiep-lon-sap-nhan-hon-1000-ty-dong-tien-co-tuc-188261209113738892.chn",
-      "published_date": "Wed, 09 Dec 26 11:38:00 +0700"
-    },
-    {
-      "title": "Sai phạm trong chào bán chứng quyền, ACBS phải thu hồi chứng khoán, hoàn tiền cho nhà đầu tư",
-      "description": "Bên cạnh khoản phạt 217,5 triệu đồng do vi phạm quy định về hồ sơ chào bán chứng quyền và công bố thông tin, Công ty TNHH Chứng khoán ACB (ACBS) còn phải thu hồi chứng khoán đã phát hành, hoàn trả tiền mua hoặc tiền đặt cọc cùng lãi phát sinh cho nhà đầu tư có yêu cầu.",
+      "title": "Hà Nội lấy ý kiến quy hoạch công viên bách thảo - bách thú gần 420ha của Vingroup",
+      "description": "Tổ hợp công viên bách thảo - bách thú gần 420ha thuộc đại đô thị Vinhomes Global Centre đang được UBND xã Ứng Thiên tổ chức lấy ý kiến cộng đồng dân cư và các cơ quan liên quan trước khi hoàn thiện quy hoạch chi tiết 1/500.",
       "source": "CafeF Thị Trường",
       "symbols": [
-        "ACB"
-      ],
-      "category": "CÔNG BỐ THÔNG TIN ĐỊNH KỲ",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/sai-pham-trong-chao-ban-chung-quyen-acbs-phai-thu-hoi-chung-khoan-hoan-tien-cho-nha-dau-tu-188261209113443826.chn",
-      "published_date": "Wed, 09 Dec 26 11:36:00 +0700"
-    },
-    {
-      "title": "\"Siêu cổ phiếu\" đình đám một thời bất ngờ tăng trần, chuyện gì đang diễn ra?",
-      "description": "Trước khi bất ngờ tăng kịch trần, cổ phiếu này đã mất hơn 36% thị giá trong chưa đầy một tháng.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/sieu-co-phieu-dinh-dam-mot-thoi-bat-ngo-tang-tran-chuyen-gi-dang-dien-ra-188261209113350738.chn",
-      "published_date": "Wed, 09 Dec 26 11:35:00 +0700"
-    },
-    {
-      "title": "Samsung, Panasonic cùng loạt ông lớn đổ hàng tỷ USD vào Đông Nam Á, Việt Nam trở thành mắt xích trong cuộc đua AI",
-      "description": "Với hàng tỷ USD được rót vào các nhà máy tại Campuchia, Thái Lan và Việt Nam, khu vực này đang từng bước trở thành mắt xích quan trọng trong cuộc đua hạ tầng AI toàn cầu.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/samsung-panasonic-cung-loat-ong-lon-do-hang-ty-usd-vao-dong-nam-a-viet-nam-tro-thanh-mat-xich-trong-cuoc-dua-ai-188261209113245012.chn",
-      "published_date": "Wed, 09 Dec 26 11:34:00 +0700"
-    },
-    {
-      "title": "PNJ bổ nhiệm một Phó Tổng giám đốc, tổ chức lại bộ máy công ty",
-      "description": "PNJ bổ nhiệm ông Đặng Hải Anh giữ chức Phó Tổng giám đốc kể từ ngày 12/12/2026 đồng thời cơ cấu lại bộ máy công ty.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "CÔNG BỐ THÔNG TIN ĐỊNH KỲ",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/pnj-bo-nhiem-mot-pho-tong-giam-doc-to-chuc-lai-bo-may-cong-ty-188261209100055163.chn",
-      "published_date": "Wed, 09 Dec 26 10:50:00 +0700"
-    },
-    {
-      "title": "Biến động nhân sự tại Vina2",
-      "description": "Vina2 bổ nhiệm ông Nguyễn Việt Trung và ông Phạm Minh Tuấn giữ chức Phó Tổng Giám đốc doanh nghiệp kể từ ngày 8/12/2026, thời hạn 5 năm.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "CÔNG BỐ THÔNG TIN ĐỊNH KỲ",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/bien-dong-nhan-su-tai-vina2-188261209100008599.chn",
-      "published_date": "Wed, 09 Dec 26 10:35:00 +0700"
-    },
-    {
-      "title": "Giá vàng 9999 SJC hôm nay 9/12/2026 bao nhiêu 1 chỉ?",
-      "description": "Giá vàng hôm nay 9/12/2026, cập nhật mới nhất giá vàng 9999 tại SJC và nhiều thương hiệu lớn trên thị trường.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-9-12-2026-bao-nhieu-1-chi-18826120909071579.chn",
-      "published_date": "Wed, 09 Dec 26 09:07:00 +0700"
-    },
-    {
-      "title": "Giá vàng hôm nay 9/12: Giảm ngày thứ 3 trong tuần",
-      "description": "Giá vàng hôm nay đồng loạt giảm từ 500.000 đồng đến 1 triệu đồng mỗi lượng.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/gia-vang-hom-nay-9-12-giam-ngay-thu-3-trong-tuan-188261209090315412.chn",
-      "published_date": "Wed, 09 Dec 26 09:05:00 +0700"
-    },
-    {
-      "title": "Niềm vui liên tiếp đến với Chủ tịch FPT Trương Gia Bình",
-      "description": "Chủ tịch HĐQT Trương Gia Bình hiện là cổ đông lớn nhất tại FPT.",
-      "source": "CafeF Thị Trường",
-      "symbols": [
-        "FPT"
+        "VHM",
+        "VIC"
       ],
       "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
       "sentiment_score": 0.0,
@@ -1063,12 +740,12 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/niem-vui-lien-tiep-den-voi-chu-tich-fpt-truong-gia-binh-188261208235256991.chn",
-      "published_date": "Wed, 09 Dec 26 00:06:00 +0700"
+      "link": "https://cafef.vn/ha-noi-lay-y-kien-quy-hoach-cong-vien-bach-thao-bach-thu-gan-420ha-cua-vingroup-188261210192632076.chn",
+      "published_date": "Thu, 10 Dec 26 19:29:00 +0700"
     },
     {
-      "title": "Đối tác ngoại muốn mua với giá sốc, một cổ phiếu HoSE phá đỉnh lịch sử",
-      "description": "Chỉ sau hai phiên giao dịch, thị giá cổ phiếu này đã tăng gần 9%, đưa vốn hóa doanh nghiệp lên hơn 5.500 tỷ đồng.",
+      "title": "Một cổ phiếu thép bất ngờ \"trần cứng\" sau thông tin doanh nghiệp muốn mua lại 100 triệu cổ phiếu",
+      "description": "Thanh khoản cũng cải thiện đáng kể với gần 7 triệu cổ phiếu được giao dịch.",
       "source": "CafeF Thị Trường",
       "symbols": [],
       "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
@@ -1080,15 +757,49 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/doi-tac-ngoai-muon-mua-voi-gia-soc-mot-co-phieu-hose-pha-dinh-lich-su-188261208222205167.chn",
-      "published_date": "Wed, 09 Dec 26 00:05:00 +0700"
+      "link": "https://cafef.vn/mot-co-phieu-thep-bat-ngo-tran-cung-sau-thong-tin-doanh-nghiep-muon-mua-lai-100-trieu-co-phieu-188261210174731075.chn",
+      "published_date": "Thu, 10 Dec 26 17:55:00 +0700"
     },
     {
-      "title": "Chuyện gì đang xảy ra với PNJ?",
-      "description": "Cổ phiếu PNJ tiếp tục lùi sâu dưới vùng đáy hơn 10 năm, mất khoảng 71% thị giá sau gần ba tháng.",
+      "title": "Thu hút hơn 5.300 lượt đăng ký, RongViet Invest 2026 vinh danh hai quán quân",
+      "description": "Ngày 8/12/2026, Lễ Tổng kết và Trao giải cuộc thi kiến thức và đầu tư chứng khoán thực tế RongViet Invest 2026 do CTCP Chứng khoán Rồng Việt tổ chức đã chính thức vinh danh hai tân quán quân bảng cá nhân và bảng đồng đội.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/thu-hut-hon-5300-luot-dang-ky-rongviet-invest-2026-vinh-danh-hai-quan-quan-188261210154837952.chn",
+      "published_date": "Thu, 10 Dec 26 17:30:00 +0700"
+    },
+    {
+      "title": "VN-Index thoát hiểm ngoạn mục cuối phiên",
+      "description": "Sau phần lớn thời gian chìm trong sắc đỏ trước áp lực bán, VN-Index bất ngờ đảo chiều vào cuối phiên 10/12, đóng cửa trên tham chiếu. Cổ phiếu công nghệ, dầu khí và thép trở thành những điểm sáng, trong khi nhóm chứng khoán và ngân hàng vẫn chịu áp lực điều chỉnh.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/vn-index-thoat-hiem-ngoan-muc-cuoi-phien-188261210155453511.chn",
+      "published_date": "Thu, 10 Dec 26 16:40:00 +0700"
+    },
+    {
+      "title": "Quỹ của Tập đoàn Vingroup trao tặng 11.000 tỷ đồng để làm 3 việc ý nghĩa ở VN, đón tin vui lớn từ Nhà nước",
+      "description": "Đây là tin vui và niềm vinh dự lớn với Quỹ Thiện Tâm của Tập đoàn Vingroup.",
       "source": "CafeF Thị Trường",
       "symbols": [
-        "PNJ"
+        "VIC"
       ],
       "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
       "sentiment_score": 0.0,
@@ -1099,8 +810,299 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/chuyen-gi-dang-xay-ra-voi-pnj-18826120822205033.chn",
-      "published_date": "Wed, 09 Dec 26 00:04:00 +0700"
+      "link": "https://cafef.vn/quy-cua-tap-doan-vingroup-trao-tang-11000-ty-dong-de-lam-3-viec-y-nghia-o-vn-don-tin-vui-lon-tu-nha-nuoc-18826121015553931.chn",
+      "published_date": "Thu, 10 Dec 26 16:10:00 +0700"
+    },
+    {
+      "title": "Shark Thủy xin lỗi bị hại vì nêu giải pháp khắc phục hậu quả có phần 'ảo tưởng'",
+      "description": "Nói lời sau cùng trước khi Tòa nghị án, Shark Thủy gửi lời xin lỗi các bị hại. Bị cáo cho biết, do quá hối hận, nóng lòng tìm giải pháp khắc phục hậu quả nên đưa ra một số phương án không đúng thực tế, thậm chí là “ảo tưởng” khiến bị hại thêm bức xúc.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/shark-thuy-xin-loi-bi-hai-vi-neu-giai-phap-khac-phuc-hau-qua-co-phan-ao-tuong-188261210155656212.chn",
+      "published_date": "Thu, 10 Dec 26 15:56:00 +0700"
+    },
+    {
+      "title": "Một cổ phiếu \"hot\" được khối ngoại ngược chiều gom hàng phiên 10/12",
+      "description": "Giao dịch của khối ngoại cân bằng khi bán ròng gần 30 tỷ đồng phiên 10/12.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/mot-co-phieu-hot-duoc-khoi-ngoai-nguoc-chieu-gom-hang-phien-10-12-188261210153404802.chn",
+      "published_date": "Thu, 10 Dec 26 15:45:00 +0700"
+    },
+    {
+      "title": "Biến động cổ đông Eximbank mới nhất: Đại gia cảng biển Hải Phòng bất ngờ giảm sở hữu",
+      "description": "GELEX tiếp tục là cổ đông nắm giữ lượng cổ phần lớn nhất được công bố tại nhà băng.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/bien-dong-co-dong-eximbank-moi-nhat-dai-gia-cang-bien-hai-phong-bat-ngo-giam-so-huu-188261210153215584.chn",
+      "published_date": "Thu, 10 Dec 26 15:32:00 +0700"
+    },
+    {
+      "title": "Thị trường ngành dược 10 tỷ USD của Việt Nam trước bước ngoặt chính sách, doanh nghiệp nào thắng lớn?",
+      "description": "Từ ngày 15/1/2027, danh mục thuốc được ưu tiên trong đấu thầu bệnh viện, dành cho thuốc có ít nhất 3 hãng sản xuất trong nước đạt chuẩn EU-GMP, dự kiến mở rộng từ 93 lên 279 loại. Chính sách này được kỳ vọng tạo lợi thế cho doanh nghiệp dược nội địa có năng lực sản xuất đạt chuẩn cao, trong đó IMP, DBD, DHG và TRA là những cái tên được SHS Research đánh giá tích cực.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/thi-truong-nganh-duoc-10-ty-usd-cua-viet-nam-truoc-buoc-ngoat-chinh-sach-doanh-nghiep-nao-thang-lon-188261210140222049.chn",
+      "published_date": "Thu, 10 Dec 26 15:24:00 +0700"
+    },
+    {
+      "title": "Vì sao nhiều người có thu nhập tốt nhưng vẫn khó tích lũy tài sản?",
+      "description": "Thu nhập tăng, tiền kiếm được nhiều hơn nhưng tài sản tích lũy vẫn không đáng kể. Khi bắt đầu tìm kiếm cơ hội đầu tư để gia tăng tài sản, không ít người lại rơi vào cảnh mua ở vùng giá cao, bán ra khi thị trường lao dốc.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/vi-sao-nhieu-nguoi-co-thu-nhap-tot-nhung-van-kho-tich-luy-tai-san-188261210140450762.chn",
+      "published_date": "Thu, 10 Dec 26 15:06:00 +0700"
+    },
+    {
+      "title": "Làm thế nào để nhận kim cương từ PNJ mà không mất tiền?",
+      "description": "Sau khi PNJ tung chính sách mới, nhiều khách hàng sở hữu kim cương của hãng đã trải nghiệm thực tế.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/pnj-tang-mien-phi-kim-cuong-trang-suc-188261210141016609.chn",
+      "published_date": "Thu, 10 Dec 26 14:10:00 +0700"
+    },
+    {
+      "title": "Bất ngờ một cổ phiếu “tím lịm” sau 14 phiên giảm sàn liên tiếp",
+      "description": "Chỉ trong vòng ba tuần, cổ phiếu này đã đánh mất hơn 63% thị giá trước khi bất ngờ đảo chiều tăng kịch trần .",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/bat-ngo-mot-co-phieu-tim-lim-sau-14-phien-giam-san-lien-tiep-188261210140216943.chn",
+      "published_date": "Thu, 10 Dec 26 14:02:00 +0700"
+    },
+    {
+      "title": "VinEnergo, Xuân Thiện, Xuân Cầu Holdings cùng đẩy mạnh đầu tư vào một lĩnh vực giàu tiềm năng",
+      "description": "Theo thống kê của MBS, 30 dự án điện mặt trời nổi bật ghi nhận những chuyển biến tích cực về pháp lý trong giai đoạn 2025-2026 có tổng công suất lên tới 5.375 MW, với tổng mức đầu tư hơn 110.000 tỷ đồng.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/vinenergo-xuan-thien-xuan-cau-holdings-cung-day-manh-dau-tu-vao-mot-linh-vuc-giau-tiem-nang-188261210140029644.chn",
+      "published_date": "Thu, 10 Dec 26 14:01:00 +0700"
+    },
+    {
+      "title": "Báo cáo phát triển bền vững của doanh nghiệp Việt: Nhìn thẳng bức tranh “hai tốc độ” trước làn sóng chuẩn mực khu vực",
+      "description": "Trong vòng ba năm qua, các nền kinh tế tại châu Á – Thái Bình Dương áp dụng bắt buộc hoặc tự nguyện bộ chuẩn mực của Hội đồng Chuẩn mực Báo cáo Phát triển bền vững Quốc tế ISSB (IFRS S1, S2) đã chiếm gần 60 nghìn tỷ USD, tương đương khoảng 47% GDP toàn cầu; riêng khối ASEAN vượt mốc 80% GDP toàn khối.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/bao-cao-phat-trien-ben-vung-cua-doanh-nghiep-viet-nhin-thang-buc-tranh-hai-toc-do-truoc-lan-song-chuan-muc-khu-vuc-188261210132435254.chn",
+      "published_date": "Thu, 10 Dec 26 13:24:00 +0700"
+    },
+    {
+      "title": "Rục rịch huy động hơn 700 tỷ, một doanh nghiệp bị phạt nặng vì dùng sai mục đích 480 tỷ vốn phát hành trước đó, phải hoàn tiền kèm lãi cho nhà đầu tư",
+      "description": "Doanh nghiệp này đã sử dụng 260 tỷ đồng huy động từ phát hành cổ phiếu riêng lẻ để cho một bên liên quan vay thay vì trả nợ ngân hàng như phương án đã công bố.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/ruc-rich-huy-dong-hon-700-ty-mot-doanh-nghiep-bi-phat-nang-vi-dung-sai-muc-dich-480-ty-von-phat-hanh-truoc-do-phai-hoan-tien-kem-lai-cho-nha-dau-tu-188261210132053939.chn",
+      "published_date": "Thu, 10 Dec 26 13:20:00 +0700"
+    },
+    {
+      "title": "Hoa Sen Group xin ý kiến cổ đông mua lại tối đa 100 triệu cổ phiếu HSG",
+      "description": "Hoa Sen Group cho biết đây là biện pháp để chủ động bảo vệ lợi ích của cổ đông và nhà đầu tư, cũng như uy tín và giá trị của cổ phiếu HSG.",
+      "source": "CafeF Thị Trường",
+      "symbols": [
+        "HSG"
+      ],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/hoa-sen-group-xin-y-kien-co-dong-mua-lai-toi-da-100-trieu-co-phieu-hsg-188261210131508008.chn",
+      "published_date": "Thu, 10 Dec 26 13:14:00 +0700"
+    },
+    {
+      "title": "Tổng Giám đốc HOSE: Nhà đầu tư tổ chức tìm kiếm bằng chứng định lượng",
+      "description": "Ngay trong phiên giao dịch đầu tiên tập trung về HOSE ngày 28/12/2026, chỉ số VN-Index sẽ phản ánh ngay lập tức các cổ phiếu chuyển từ HNX sang (trong khi các rổ chỉ số thành phần khác chưa tính ngay), đồng thời thị trường vận hành cơ chế phân bảng mới với khoảng 151–155 cổ phiếu vào Bảng Chính (Prime Board).",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/tong-giam-doc-hose-nha-dau-tu-to-chuc-tim-kiem-bang-chung-dinh-luong-188261210130708083.chn",
+      "published_date": "Thu, 10 Dec 26 13:07:00 +0700"
+    },
+    {
+      "title": "Giá vàng bạc 10/12 biến động mạnh: Cập nhật mới nhất tại Phú Quý, DOJI, SJC, BTMC, BTMH",
+      "description": "Cập nhật giá vàng bạc 10/12 mới nhất tại Phú Quý, DOJI, SJC, BTMC, BTMH phân hóa mạnh.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/gia-vang-bac-10-12-bien-dong-manh-cap-nhat-moi-nhat-tai-phu-quy-doji-sjc-btmc-btmh-188261210130100839.chn",
+      "published_date": "Thu, 10 Dec 26 13:00:00 +0700"
+    },
+    {
+      "title": "Phở Thìn Lò Đúc vướng tranh cãi, thực khách phàn nàn mỗi nơi một vị: Chuyên gia F&B chỉ ra điểm yếu chí mạng của nhượng quyền",
+      "description": "Bên cạnh tranh chấp pháp lý, chất lượng không đồng nhất giữa các cơ sở Phở Thìn Lò Đúc còn đặt ra bài toán giữ uy tín thương hiệu và quyền lợi đối tác. Chuyên gia F&B Hoàng Tùng chỉ ra những lỗ hổng trong mô hình nhượng quyền.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/pho-thin-lo-duc-vuong-tranh-cai-thuc-khach-phan-nan-moi-noi-mot-vi-chuyen-gia-fb-chi-ra-diem-yeu-chi-mang-cua-nhuong-quyen-188261210104719588.chn",
+      "published_date": "Thu, 10 Dec 26 12:31:00 +0700"
+    },
+    {
+      "title": "Bầu Đức tính trồng thêm 5.000 ha cà phê năm 2027 sau khi đón \"tin vui\"",
+      "description": "Gần 4.000 ha cà phê của HAGL tại Việt Nam và Lào vừa đạt các chứng nhận quốc tế về canh tác bền vững và hữu cơ.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/bau-duc-tinh-trong-them-5000-ha-ca-phe-nam-2027-sau-khi-don-tin-vui-188261210112654955.chn",
+      "published_date": "Thu, 10 Dec 26 11:29:00 +0700"
+    },
+    {
+      "title": "Giá vàng hôm nay 10/12: Quay đầu tăng sau 3 ngày giảm liên tiếp",
+      "description": "Với 2 lần điều chỉnh trong chiều qua, giá vàng sáng nay ghi nhận mức tăng từ 500.000 đồng đến 1,4 triệu đồng mỗi lượng.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/gia-vang-hom-nay-10-12-quay-dau-tang-sau-3-ngay-giam-lien-tiep-188261210104804585.chn",
+      "published_date": "Thu, 10 Dec 26 10:48:00 +0700"
+    },
+    {
+      "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+      "description": "Theo Viện kiểm sát, bị cáo Tống Thị Kim Liên là người có chức vụ, quyền hạn trong doanh nghiệp tư nhân nhưng đã nhận hơn 31 tỷ đồng để tạo dòng tiền \"khống\" cho Egroup theo yêu cầu của Shark Thủy. Hành vi này đủ yếu tố cấu thành tội “Nhận hối lộ”.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+      "published_date": "Thu, 10 Dec 26 10:10:00 +0700"
     }
   ]
 }
