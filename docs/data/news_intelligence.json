@@ -1,23 +1,32 @@
 {
-  "last_updated": "2026-12-17 07:57:01",
-  "total_news_scanned": 160,
+  "last_updated": "2026-12-17 14:50:28",
+  "total_news_scanned": 120,
   "red_flags_detected": 0,
   "catalysts_detected": 0,
   "system_verdict": "AN TOÀN",
   "symbols_sentiment": {
     "FPT": {
       "symbol": "FPT",
-      "news_count": 4,
+      "news_count": 5,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
+      "latest_headline": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
+        {
+          "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
+          "date": "Thu, 17 Dec 26 16:34:00 +0700",
+          "source": "CafeF Thị Trường",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn"
+        },
         {
           "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
           "date": "Thu, 17 Dec 26 09:04:00 +0700",
@@ -103,6 +112,15 @@
           "link": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn"
         },
         {
+          "title": "Ngày 18/12, gửi 500 triệu đồng kỳ hạn 6 tháng tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank, ACB,... nhận được bao nhiêu tiền lãi?",
+          "date": "Thu, 17 Dec 26 21:40:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/ngay-18-12-gui-500-trieu-dong-ky-han-6-thang-tai-bidv-vietinbank-vietcombank-agribank-shb-lpbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261217214054019.chn"
+        },
+        {
           "title": "Ngân hàng Big4 đầu tiên có vốn điều lệ trên 90.000 tỷ đồng",
           "date": "Wed, 16 Dec 26 15:20:00 +0700",
           "source": "CafeF Tài Chính Ngân Hàng",
@@ -119,15 +137,6 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/dien-bien-chua-tung-thay-tai-vietcombank-trong-hon-mot-thap-ky-nguoi-khong-lo-da-thuc-giac-188261216083023673.chn"
-        },
-        {
-          "title": "Giữa tháng 12 gửi 100 triệu tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank,… tới 2027 lãi bao nhiêu?",
-          "date": "Wed, 16 Dec 26 07:57:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/giua-thang-12-gui-100-trieu-tai-bidv-vietinbank-vietcombank-agribank-shb-lpbank-toi-2027-lai-bao-nhieu-188261216065642539.chn"
         }
       ]
     },
@@ -146,68 +155,26 @@
     },
     "TCB": {
       "symbol": "TCB",
-      "news_count": 4,
-      "net_sentiment": 0.0,
-      "status": "THÔNG TIN ỔN ĐỊNH",
-      "status_badge": "neutral",
-      "has_red_flag": false,
-      "has_catalyst": false,
-      "latest_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Duy trì tỷ trọng khuyến nghị",
-      "sentiment_multiplier": 1.0,
-      "related_news": [
-        {
-          "title": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-          "date": "Wed, 16 Dec 26 17:04:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/ngay-16-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261216170628034.chn"
-        },
-        {
-          "title": "Ngày 15/12, gửi dưới 100 triệu đồng kỳ hạn 24 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-          "date": "Tue, 15 Dec 26 16:46:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/ngay-15-12-gui-duoi-100-trieu-dong-ky-han-24-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261215164751323.chn"
-        },
-        {
-          "title": "Techcombank được TABInsights xếp hạng ngân hàng mạnh nhất Việt Nam",
-          "date": "Wed, 16 Dec 2026 14:00:00 +0700",
-          "source": "VnExpress Kinh Doanh",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://vnexpress.net/techcombank-duoc-tabinsights-xep-hang-ngan-hang-manh-nhat-viet-nam-5156796.html"
-        },
-        {
-          "title": "Techcombank chi 300 tỷ cho công ty AI do Phạm Hy Hiếu làm CEO",
-          "date": "Tue, 15 Dec 2026 13:37:27 +0700",
-          "source": "VnExpress Kinh Doanh",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html"
-        }
-      ]
-    },
-    "ACB": {
-      "symbol": "ACB",
       "news_count": 2,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "latest_headline": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
+        {
+          "title": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "date": "Thu, 17 Dec 26 20:32:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/ngay-17-12-gui-duoi-100-trieu-dong-ky-han-6-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261217203345917.chn"
+        },
         {
           "title": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
           "date": "Wed, 16 Dec 26 17:04:00 +0700",
@@ -216,15 +183,48 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/ngay-16-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261216170628034.chn"
-        },
+        }
+      ]
+    },
+    "ACB": {
+      "symbol": "ACB",
+      "news_count": 3,
+      "net_sentiment": 0.0,
+      "status": "THÔNG TIN ỔN ĐỊNH",
+      "status_badge": "neutral",
+      "has_red_flag": false,
+      "has_catalyst": false,
+      "latest_headline": "Ngày 18/12, gửi 500 triệu đồng kỳ hạn 6 tháng tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank, ACB,... nhận được bao nhiêu tiền lãi?",
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Duy trì tỷ trọng khuyến nghị",
+      "sentiment_multiplier": 1.0,
+      "related_news": [
         {
-          "title": "Ngày 15/12, gửi dưới 100 triệu đồng kỳ hạn 24 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-          "date": "Tue, 15 Dec 26 16:46:00 +0700",
+          "title": "Ngày 18/12, gửi 500 triệu đồng kỳ hạn 6 tháng tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank, ACB,... nhận được bao nhiêu tiền lãi?",
+          "date": "Thu, 17 Dec 26 21:40:00 +0700",
           "source": "CafeF Tài Chính Ngân Hàng",
           "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/ngay-15-12-gui-duoi-100-trieu-dong-ky-han-24-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261215164751323.chn"
+          "link": "https://cafef.vn/ngay-18-12-gui-500-trieu-dong-ky-han-6-thang-tai-bidv-vietinbank-vietcombank-agribank-shb-lpbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261217214054019.chn"
+        },
+        {
+          "title": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "date": "Thu, 17 Dec 26 20:32:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/ngay-17-12-gui-duoi-100-trieu-dong-ky-han-6-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261217203345917.chn"
+        },
+        {
+          "title": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "date": "Wed, 16 Dec 26 17:04:00 +0700",
+          "source": "CafeF Tài Chính Ngân Hàng",
+          "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/ngay-16-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261216170628034.chn"
         }
       ]
     },
@@ -419,7 +419,7 @@
     },
     {
       "title": "Mở rộng điều tra vụ mua bán hóa đơn khống ở Công ty TNHH Nghệ sĩ Quyền Linh",
-      "description": "TPO - Công an TPHCM đã khởi tố 6 bị can liên quan đến đường dây mua bán trái phép 201 hóa đơn giá trị gia tăng có tổng giá trị hơn 665,6 tỷ đồng, nhằm hợp thức hóa hồ sơ vay vốn ngân hàng.",
+      "description": "Công an TPHCM đã khởi tố 6 bị can liên quan đến đường dây mua bán trái phép 201 hóa đơn giá trị gia tăng có tổng giá trị hơn 665,6 tỷ đồng, nhằm hợp thức hóa hồ sơ vay vốn ngân hàng.",
       "source": "CafeF Doanh Nghiệp (CBTT)",
       "symbols": [],
       "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
@@ -516,6 +516,25 @@
       "published_date": "Wed, 16 Dec 26 10:41:00 +0700"
     },
     {
+      "title": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
+      "description": "Sáng 17/12/2026, Công ty Cổ phần KIM LONG MOTOR Huế (KIM LONG MOTOR) tổ chức lễ khánh thành Nhà máy pin KIMLONG – Công nghệ đến từ pin BYD tại khu công nghiệp sản xuất, lắp ráp ô tô của doanh nghiệp ở Thành phố Huế.",
+      "source": "CafeF Doanh Nghiệp (CBTT)",
+      "symbols": [],
+      "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
+      "sentiment_score": 0.7,
+      "sentiment_label": "TÍCH CỰC MẠNH",
+      "sentiment_badge": "pos",
+      "is_red_flag": false,
+      "is_catalyst": true,
+      "triggers_found": [
+        "khánh thành nhà máy"
+      ],
+      "re_eval_action": "STRONG_BUY_CATALYST",
+      "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
+      "link": "https://cafef.vn/khanh-thanh-nha-may-san-xuat-pin-xe-dien-130-trieu-usd-tai-hue-188261217150638225.chn",
+      "published_date": "Thu, 17 Dec 26 15:28:00 +0700"
+    },
+    {
       "title": "Một doanh nghiệp sắp trả cổ tức tiền mặt 241% ngay tháng này",
       "description": "Ngoài khoản cổ tức tiền mặt hơn 362 tỷ đồng được thanh toán vào ngày cuối cùng của năm 2026, doanh nghiệp còn phát hành cổ phiếu thưởng với tỷ lệ 183%.",
       "source": "CafeF Doanh Nghiệp (CBTT)",
@@ -534,27 +553,6 @@
       "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
       "link": "https://cafef.vn/mot-doanh-nghiep-sap-tra-co-tuc-tien-mat-241-ngay-thang-nay-188261216162120476.chn",
       "published_date": "Thu, 17 Dec 26 00:03:00 +0700"
-    },
-    {
-      "title": "Một thành viên HĐQT Kido đăng ký mua 1 triệu cổ phiếu KDC",
-      "description": "Ông Vương Ngọc Xiềm - Thành viên HĐQT kiêm Phó Tổng giám đốc Kido đăng ký mua 1 triệu cổ phiếu KDC.",
-      "source": "CafeF Doanh Nghiệp (CBTT)",
-      "symbols": [
-        "KDC"
-      ],
-      "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
-      "sentiment_score": 0.7,
-      "sentiment_label": "TÍCH CỰC MẠNH",
-      "sentiment_badge": "pos",
-      "is_red_flag": false,
-      "is_catalyst": true,
-      "triggers_found": [
-        "đăng ký mua"
-      ],
-      "re_eval_action": "STRONG_BUY_CATALYST",
-      "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/mot-thanh-vien-hdqt-kido-dang-ky-mua-1-trieu-co-phieu-kdc-188261216065629791.chn",
-      "published_date": "Wed, 16 Dec 26 07:56:00 +0700"
     },
     {
       "title": "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
@@ -656,12 +654,12 @@
       "published_date": "Thu, 17 Dec 26 11:43:00 +0700"
     },
     {
-      "title": "TS. Đinh Thế Hiển: Muốn giảm lãi suất cho vay bền vững, cần đưa ngân hàng thương mại trở về đúng vai trò",
-      "description": "Nhu cầu vốn phục vụ sản xuất, kinh doanh, đầu tư hạ tầng và tiêu dùng tiếp tục đặt ra áp lực đối với hệ thống ngân hàng. Trong khi đó, việc giảm lãi suất cho vay cần được cân đối với khả năng huy động và cung ứng vốn của nền kinh tế.",
-      "source": "CafeF Tài Chính Ngân Hàng",
+      "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+      "description": "VN-Index giảm gần 9 điểm trong phiên giao dịch hôm nay (17/12), lùi xuống dưới mốc 1.650 điểm. Áp lực bán tập trung ở nhóm cổ phiếu ngân hàng vốn hóa lớn.",
+      "source": "CafeF Thị Trường",
       "symbols": [],
-      "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
-      "sentiment_score": 0.1,
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
       "sentiment_label": "TRUNG TÍNH",
       "sentiment_badge": "neutral",
       "is_red_flag": false,
@@ -669,16 +667,18 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/ts-dinh-the-hien-muon-giam-lai-suat-cho-vay-ben-vung-can-dua-ngan-hang-thuong-mai-tro-ve-dung-vai-tro-188261215212708336.chn",
-      "published_date": "Wed, 16 Dec 26 06:25:00 +0700"
+      "link": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+      "published_date": "Thu, 17 Dec 26 19:13:00 +0700"
     },
     {
-      "title": "Áp lực cung ứng vốn đè nặng lên hệ thống ngân hàng",
-      "description": "Thị trường vốn chưa phát triển tương xứng khiến hệ thống ngân hàng tiếp tục gánh phần lớn nhu cầu vốn của nền kinh tế, trong khi dư địa chính sách tiền tệ ngày càng hạn hẹp. Trước mục tiêu tăng trưởng hai con số giai đoạn 2026-2030, ngành ngân hàng đứng trước yêu cầu vừa bảo đảm cung ứng vốn, vừa giữ ổn định vĩ mô và tăng tốc hiện đại hóa.",
-      "source": "CafeF Tài Chính Ngân Hàng",
-      "symbols": [],
-      "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
-      "sentiment_score": 0.1,
+      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
+      "description": "Chiều mua, FPT dẫn đầu chiều mua ròng với giá trị khoảng 103 tỷ đồng, vượt xa các mã còn lại.",
+      "source": "CafeF Thị Trường",
+      "symbols": [
+        "FPT"
+      ],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
       "sentiment_label": "TRUNG TÍNH",
       "sentiment_badge": "neutral",
       "is_red_flag": false,
@@ -686,8 +686,44 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/ap-luc-cung-ung-von-de-nang-len-he-thong-ngan-hang-188261215224228622.chn",
-      "published_date": "Wed, 16 Dec 26 05:42:00 +0700"
+      "link": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
+      "published_date": "Thu, 17 Dec 26 16:34:00 +0700"
+    },
+    {
+      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
+      "description": "VIAGS đã lên tiếng xin lỗi sau khi một nhân viên công ty đăng tải nội dung liên quan đến thông tin cá nhân của khách hàng trên mạng xã hội, đồng thời tạm đình chỉ công việc người này để xác minh trách nhiệm.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
+      "published_date": "Thu, 17 Dec 26 15:57:00 +0700"
+    },
+    {
+      "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
+      "description": "Sinh viên Học viện Ngân hàng sẽ có cơ hội tiếp cận kiến thức đầu tư tài chính, quản trị rủi ro và kinh nghiệm thực tế từ các chuyên gia của Sở Giao dịch Chứng khoán Việt Nam (VNX).",
+      "source": "CafeF Thị Trường",
+      "symbols": [
+        "VNX"
+      ],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
+      "published_date": "Thu, 17 Dec 26 15:46:00 +0700"
     },
     {
       "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
@@ -1102,43 +1138,6 @@
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
       "link": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
       "published_date": "Wed, 16 Dec 26 15:30:00 +0700"
-    },
-    {
-      "title": "VanEck và Xtrackers sắp cơ cấu danh mục: NVL được mua mạnh, SHB và VCI đối mặt áp lực bán triệu cổ phiếu",
-      "description": "Trong kỳ cơ cấu ETF quý IV/2026, NVL dự kiến trở thành cổ phiếu được mua ròng nhiều nhất với khoảng 14,4 triệu đơn vị. Ở chiều ngược lại, SHB, VCI, BID, HSG và DIG nằm trong nhóm chịu áp lực bán lớn, trong khi DIG, FTS và HSG chính thức bị loại khỏi MarketVector Vietnam Local Index.",
-      "source": "CafeF Thị Trường",
-      "symbols": [
-        "BID",
-        "VCI"
-      ],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn",
-      "published_date": "Wed, 16 Dec 26 15:29:00 +0700"
-    },
-    {
-      "title": "Giá vàng PNJ tiếp tục gây \"sốc\"",
-      "description": "Giá bán vàng nhẫn PNJ hiện thấp hơn các thương hiệu lớn khoảng 5 triệu đồng/lượng.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/gia-vang-pnj-tiep-tuc-gay-soc-188261216151948058.chn",
-      "published_date": "Wed, 16 Dec 26 15:22:00 +0700"
     }
   ]
 }

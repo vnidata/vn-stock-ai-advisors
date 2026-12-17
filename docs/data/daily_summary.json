@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 07:57:03 (UTC+7)",
+  "last_updated": "2026-12-17 14:50:32 (UTC+7)",
   "trading_date": "2026-12-17",
   "vnindex": {
     "close": 1648.63,
@@ -10,18 +10,18 @@
     "sma_50": 1704.1,
     "sma_200": 1770.05,
     "regime": "BEAR",
-    "gainers": 134,
-    "losers": 161,
-    "unchanged": 105,
-    "ceilings": 11,
-    "floors": 9,
+    "gainers": 127,
+    "losers": 177,
+    "unchanged": 64,
+    "ceilings": 3,
+    "floors": 6,
     "hose_breadth": {
-      "gainers": 134,
-      "losers": 161,
-      "unchanged": 105,
-      "ceilings": 11,
-      "floors": 9,
-      "total": 400
+      "gainers": 127,
+      "losers": 177,
+      "unchanged": 64,
+      "ceilings": 3,
+      "floors": 6,
+      "total": 368
     },
     "watchlist_breadth": {
       "gainers": 3,
@@ -31,11 +31,11 @@
     }
   },
   "news_radar": {
-    "total_news_scanned": 160,
+    "total_news_scanned": 120,
     "red_flags_detected": 0,
     "catalysts_detected": 0,
     "system_verdict": "AN TOÀN",
-    "last_scanned": "2026-12-17 07:57:01"
+    "last_scanned": "2026-12-17 14:50:28"
   },
   "portfolio_summary": {
     "total_positions": 14,
@@ -1069,9 +1069,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
+        "latest_headline": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 4,
+        "news_count": 5,
         "re_eval_note": ""
       },
       {
@@ -1117,9 +1117,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+        "latest_headline": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 4,
+        "news_count": 2,
         "re_eval_note": ""
       },
       {
@@ -1129,9 +1129,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+        "latest_headline": "Ngày 18/12, gửi 500 triệu đồng kỳ hạn 6 tháng tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank, ACB,... nhận được bao nhiêu tiền lãi?",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 2,
+        "news_count": 3,
         "re_eval_note": ""
       },
       {
@@ -1276,7 +1276,7 @@
       "quant_criteria": "Tăng trưởng lợi nhuận EPS 20%+ bền vững 5 năm, tỷ lệ nợ vay thấp, dòng tiền thuần dồi dào.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới"
+      "latest_headline": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng"
     },
     {
       "symbol": "HPG",
@@ -1388,7 +1388,7 @@
       "quant_criteria": "Tỷ lệ an toàn vốn CAR cao nhất ngành (>15%), biên lãi thuần NIM phục hồi, giao dịch sôi động.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?"
+      "latest_headline": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?"
     },
     {
       "symbol": "ACB",
@@ -1416,7 +1416,7 @@
       "quant_criteria": "ROE ổn định 22-25%, hồ sơ rủi ro tín dụng sạch, cổ tức tiền mặt và cổ phiếu đều đặn hàng năm.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?"
+      "latest_headline": "Ngày 18/12, gửi 500 triệu đồng kỳ hạn 6 tháng tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank, ACB,... nhận được bao nhiêu tiền lãi?"
     },
     {
       "symbol": "SSI",
@@ -1706,7 +1706,7 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.0x | RS 46",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "news_headline": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -1800,7 +1800,7 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.0x | RS 46",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "news_headline": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -1906,7 +1906,7 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.0x | RS 46",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "news_headline": "Ngày 17/12, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -2108,7 +2108,7 @@
           "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 1.2x",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "news_headline": "Ngày 18/12, gửi 500 triệu đồng kỳ hạn 6 tháng tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank, ACB,... nhận được bao nhiêu tiền lãi?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         }
