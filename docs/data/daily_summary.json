@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 08:10:47 (UTC+7)",
+  "last_updated": "2026-12-21 17:52:58 (UTC+7)",
   "trading_date": "2026-12-21",
   "vnindex": {
     "close": 1618.66,
@@ -35,7 +35,7 @@
     "red_flags_detected": 0,
     "catalysts_detected": 1,
     "system_verdict": "AN TOÀN",
-    "last_scanned": "2026-12-21 08:10:45"
+    "last_scanned": "2026-12-21 17:52:57"
   },
   "portfolio_summary": {
     "total_positions": 14,
@@ -1063,13 +1063,13 @@
       {
         "symbol": "VCB",
         "sector": "Banking",
-        "net_sentiment": 0.35,
+        "net_sentiment": 0.47,
         "sentiment_multiplier": 1.2,
         "status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
         "status_badge": "pos",
-        "latest_headline": "Ông Lê Quang Vinh lần đầu tiên đăng ký mua cổ phiếu Vietcombank kể từ khi lên làm Tổng Giám đốc",
+        "latest_headline": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
         "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin",
-        "news_count": 2,
+        "news_count": 3,
         "re_eval_note": ""
       }
     ],
@@ -1094,7 +1094,7 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Đối thủ một thời của Hòa Phát công bố thông tin quan trọng liên quan đến thủ tục phá sản",
+        "latest_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
         "news_count": 1,
         "re_eval_note": ""
@@ -1118,9 +1118,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Giải Marathon Quốc tế TP.HCM Techcombank: Sức hút từ hệ sinh thái trải nghiệm",
+        "latest_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 5,
+        "news_count": 7,
         "re_eval_note": ""
       },
       {
@@ -1130,9 +1130,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "ACB bổ nhiệm lại ba Phó Tổng giám đốc",
+        "latest_headline": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 3,
+        "news_count": 4,
         "re_eval_note": ""
       },
       {
@@ -1156,7 +1156,7 @@
         "status_badge": "neutral",
         "latest_headline": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 2,
+        "news_count": 1,
         "re_eval_note": ""
       },
       {
@@ -1305,7 +1305,7 @@
       "quant_criteria": "Thanh khoản top 1 VN30, Beta cao theo sóng hồi, biên lợi nhuận cải thiện theo chu kỳ phục hồi giá thép HRC.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Đối thủ một thời của Hòa Phát công bố thông tin quan trọng liên quan đến thủ tục phá sản"
+      "latest_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?"
     },
     {
       "symbol": "VCB",
@@ -1333,7 +1333,7 @@
       "quant_criteria": "Vốn hóa số 1, trụ đỡ tâm lý điều tiết thị trường, sức khỏe tài chính chuẩn mực Basel III.",
       "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
       "news_badge": "pos",
-      "latest_headline": "Ông Lê Quang Vinh lần đầu tiên đăng ký mua cổ phiếu Vietcombank kể từ khi lên làm Tổng Giám đốc"
+      "latest_headline": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027"
     },
     {
       "symbol": "MBB",
@@ -1389,7 +1389,7 @@
       "quant_criteria": "Tỷ lệ an toàn vốn CAR cao nhất ngành (>15%), biên lãi thuần NIM phục hồi, giao dịch sôi động.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Giải Marathon Quốc tế TP.HCM Techcombank: Sức hút từ hệ sinh thái trải nghiệm"
+      "latest_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?"
     },
     {
       "symbol": "ACB",
@@ -1417,7 +1417,7 @@
       "quant_criteria": "ROE ổn định 22-25%, hồ sơ rủi ro tín dụng sạch, cổ tức tiền mặt và cổ phiếu đều đặn hàng năm.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "ACB bổ nhiệm lại ba Phó Tổng giám đốc"
+      "latest_headline": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?"
     },
     {
       "symbol": "SSI",
@@ -1707,7 +1707,7 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.4x | RS 40",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Giải Marathon Quốc tế TP.HCM Techcombank: Sức hút từ hệ sinh thái trải nghiệm",
+          "news_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -1801,7 +1801,7 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.4x | RS 40",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Giải Marathon Quốc tế TP.HCM Techcombank: Sức hút từ hệ sinh thái trải nghiệm",
+          "news_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -1907,7 +1907,7 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.4x | RS 40",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Giải Marathon Quốc tế TP.HCM Techcombank: Sức hút từ hệ sinh thái trải nghiệm",
+          "news_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -2055,9 +2055,9 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.9x | RS 36",
           "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
           "news_badge": "pos",
-          "news_headline": "Ông Lê Quang Vinh lần đầu tiên đăng ký mua cổ phiếu Vietcombank kể từ khi lên làm Tổng Giám đốc",
+          "news_headline": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
           "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
-          "news_score": 0.35
+          "news_score": 0.47
         },
         {
           "symbol": "MBB",
@@ -2109,7 +2109,7 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.0x | RS 44",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "ACB bổ nhiệm lại ba Phó Tổng giám đốc",
+          "news_headline": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         }
