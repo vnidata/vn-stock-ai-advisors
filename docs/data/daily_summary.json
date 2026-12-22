@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 08:16:41 (UTC+7)",
+  "last_updated": "2026-12-22 15:55:42 (UTC+7)",
   "trading_date": "2026-12-22",
   "vnindex": {
     "close": 1619.59,
@@ -35,7 +35,7 @@
     "red_flags_detected": 0,
     "catalysts_detected": 1,
     "system_verdict": "AN TOÀN",
-    "last_scanned": "2026-12-22 08:16:38"
+    "last_scanned": "2026-12-22 15:55:39"
   },
   "portfolio_summary": {
     "total_positions": 14,
@@ -90,7 +90,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
       "volume": 2610500
     },
@@ -114,7 +114,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 0.9x",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
       "volume": 617800
     },
@@ -162,7 +162,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
       "volume": 2610500
     },
@@ -186,7 +186,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 0.9x",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
       "volume": 617800
     },
@@ -234,7 +234,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
       "volume": 2610500
     },
@@ -258,7 +258,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 0.9x",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
       "volume": 617800
     },
@@ -282,7 +282,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
       "volume": 2610500
     },
@@ -306,7 +306,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 1.6x",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
       "volume": 4013400
     },
@@ -354,7 +354,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.6x | RS 43",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
       "volume": 16847700
     },
@@ -424,7 +424,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.84%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -445,7 +445,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.37%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -487,7 +487,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.84%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -508,7 +508,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.37%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -550,7 +550,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.84%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -571,7 +571,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.37%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -592,7 +592,7 @@
       "technical_reason": "Hiệu suất suy giảm -16.18%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -613,7 +613,7 @@
       "technical_reason": "Hiệu suất suy giảm -11.67%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -655,7 +655,7 @@
       "technical_reason": "Hiệu suất suy giảm -8.47%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -720,7 +720,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.84%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -741,7 +741,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.37%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -783,7 +783,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.84%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -804,7 +804,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.37%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -846,7 +846,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.84%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -867,7 +867,7 @@
       "technical_reason": "Hiệu suất suy giảm -10.37%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -888,7 +888,7 @@
       "technical_reason": "Hiệu suất suy giảm -16.18%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -909,7 +909,7 @@
       "technical_reason": "Hiệu suất suy giảm -11.67%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -951,7 +951,7 @@
       "technical_reason": "Hiệu suất suy giảm -8.47%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral"
     },
     {
@@ -1063,13 +1063,13 @@
       {
         "symbol": "VCB",
         "sector": "Banking",
-        "net_sentiment": 0.47,
+        "net_sentiment": 0.35,
         "sentiment_multiplier": 1.2,
         "status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
         "status_badge": "pos",
         "latest_headline": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
         "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin",
-        "news_count": 3,
+        "news_count": 4,
         "re_eval_note": ""
       }
     ],
@@ -1082,9 +1082,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "FPT của ông Trương Gia Bình tạo bản sao số bảo vật hơn 1.200 năm tuổi, người dân có thể gióng chuông bằng điện thoại",
+        "latest_headline": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 1,
+        "news_count": 2,
         "re_eval_note": ""
       },
       {
@@ -1094,9 +1094,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
+        "latest_headline": "Tập đoàn của tỷ phú Trần Đình Long nhận tin vui",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 1,
+        "news_count": 2,
         "re_eval_note": ""
       },
       {
@@ -1104,11 +1104,11 @@
         "sector": "Banking",
         "net_sentiment": 0.0,
         "sentiment_multiplier": 1.0,
-        "status": "THÔNG TIN ỔN ĐỊNH",
+        "status": "THÔNG TIN BÌNH ỔN",
         "status_badge": "neutral",
-        "latest_headline": "Lãi suất ngân hàng Quân đội (MB) ngày 20/12: Gửi tiết kiệm kỳ hạn nào hưởng lãi suất cao nhất?",
-        "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 1,
+        "latest_headline": "Không có thông tin bất thường gần đây",
+        "action_desc": "Duy trì khuyến nghị định lượng gốc",
+        "news_count": 0,
         "re_eval_note": ""
       },
       {
@@ -1120,7 +1120,7 @@
         "status_badge": "neutral",
         "latest_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 6,
+        "news_count": 8,
         "re_eval_note": ""
       },
       {
@@ -1130,9 +1130,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+        "latest_headline": "Dấu ấn “kép” của CUB đằng sau khoản vay quốc tế đầu tiên của ACB",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 3,
+        "news_count": 5,
         "re_eval_note": ""
       },
       {
@@ -1176,11 +1176,11 @@
         "sector": "Retail",
         "net_sentiment": 0.0,
         "sentiment_multiplier": 1.0,
-        "status": "THÔNG TIN ỔN ĐỊNH",
+        "status": "THÔNG TIN BÌNH ỔN",
         "status_badge": "neutral",
-        "latest_headline": "Chủ tịch TGDĐ Nguyễn Đức Tài: Ở tập đoàn tôi, cùng làm quản lý cửa hàng nhưng có người nhận 15 triệu, người có thể lĩnh 60 triệu đồng/tháng",
-        "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 1,
+        "latest_headline": "Không có thông tin bất thường gần đây",
+        "action_desc": "Duy trì khuyến nghị định lượng gốc",
+        "news_count": 0,
         "re_eval_note": ""
       },
       {
@@ -1188,11 +1188,11 @@
         "sector": "Consumer",
         "net_sentiment": 0.0,
         "sentiment_multiplier": 1.0,
-        "status": "THÔNG TIN BÌNH ỔN",
+        "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Không có thông tin bất thường gần đây",
-        "action_desc": "Duy trì khuyến nghị định lượng gốc",
-        "news_count": 0,
+        "latest_headline": "Doanh nhân gây chú ý năm 2026: Ông Trịnh Văn Quyết, bà Nguyễn Thị Như Loan tái xuất, gia đình ông Phạm Nhật Vượng có thêm tỷ phú USD",
+        "action_desc": "Duy trì tỷ trọng khuyến nghị",
+        "news_count": 1,
         "re_eval_note": ""
       },
       {
@@ -1224,11 +1224,11 @@
         "sector": "Energy",
         "net_sentiment": 0.0,
         "sentiment_multiplier": 1.0,
-        "status": "THÔNG TIN ỔN ĐỊNH",
+        "status": "THÔNG TIN BÌNH ỔN",
         "status_badge": "neutral",
-        "latest_headline": "Phía sau 220.000 chiếc ô tô và mạng lưới 17.000 nhà khoa học của Vingroup",
-        "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 2,
+        "latest_headline": "Không có thông tin bất thường gần đây",
+        "action_desc": "Duy trì khuyến nghị định lượng gốc",
+        "news_count": 0,
         "re_eval_note": ""
       },
       {
@@ -1277,7 +1277,7 @@
       "quant_criteria": "Tăng trưởng lợi nhuận EPS 20%+ bền vững 5 năm, tỷ lệ nợ vay thấp, dòng tiền thuần dồi dào.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "FPT của ông Trương Gia Bình tạo bản sao số bảo vật hơn 1.200 năm tuổi, người dân có thể gióng chuông bằng điện thoại"
+      "latest_headline": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa"
     },
     {
       "symbol": "HPG",
@@ -1305,7 +1305,7 @@
       "quant_criteria": "Thanh khoản top 1 VN30, Beta cao theo sóng hồi, biên lợi nhuận cải thiện theo chu kỳ phục hồi giá thép HRC.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?"
+      "latest_headline": "Tập đoàn của tỷ phú Trần Đình Long nhận tin vui"
     },
     {
       "symbol": "VCB",
@@ -1359,9 +1359,9 @@
       "ai_radar_action": "Quan sát tín hiệu tích lũy cạn cung; Đưa vào Radar chờ phiên bùng nổ FTD",
       "selection_reason": "Ngân hàng thương mại cổ phần dẫn đầu về tốc độ số hóa và tỷ lệ tiền gửi không kỳ hạn (CASA > 40%). Hiệu quả sinh lời ROE > 20%, định giá P/B ở vùng chiết khấu sâu thu hút dòng tiền định chế.",
       "quant_criteria": "CASA top 1, tăng trưởng tín dụng vượt trội ngành, thanh khoản trung bình >15M cp/phiên.",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
-      "latest_headline": "Lãi suất ngân hàng Quân đội (MB) ngày 20/12: Gửi tiết kiệm kỳ hạn nào hưởng lãi suất cao nhất?"
+      "latest_headline": "Không có thông tin bất thường gần đây"
     },
     {
       "symbol": "TCB",
@@ -1417,7 +1417,7 @@
       "quant_criteria": "ROE ổn định 22-25%, hồ sơ rủi ro tín dụng sạch, cổ tức tiền mặt và cổ phiếu đều đặn hàng năm.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?"
+      "latest_headline": "Dấu ấn “kép” của CUB đằng sau khoản vay quốc tế đầu tiên của ACB"
     },
     {
       "symbol": "SSI",
@@ -1527,9 +1527,9 @@
       "ai_radar_action": "Quan sát tín hiệu tích lũy cạn cung; Đưa vào Radar chờ phiên bùng nổ FTD",
       "selection_reason": "Chuỗi bán lẻ đa ngành số 1 Việt Nam (Thế Giới Di Động, Điện Máy Xanh, Bách Hóa Xanh, An Khang). Tái cấu trúc thành công chuỗi Bách Hóa Xanh đạt điểm hòa vốn và bước vào chu kỳ đóng góp lợi nhuận ròng tăng tốc.",
       "quant_criteria": "Doanh thu tăng trưởng sau tái cấu trúc, dòng tiền FCF mạnh, cổ phiếu phục hồi chu kỳ tiêu dùng.",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
-      "latest_headline": "Chủ tịch TGDĐ Nguyễn Đức Tài: Ở tập đoàn tôi, cùng làm quản lý cửa hàng nhưng có người nhận 15 triệu, người có thể lĩnh 60 triệu đồng/tháng"
+      "latest_headline": "Không có thông tin bất thường gần đây"
     },
     {
       "symbol": "MSN",
@@ -1555,9 +1555,9 @@
       "ai_radar_action": "Quan sát tín hiệu tích lũy cạn cung; Đưa vào Radar chờ phiên bùng nổ FTD",
       "selection_reason": "Tập đoàn tiêu dùng - bán lẻ nhu yếu phẩm tích hợp lớn nhất Việt Nam (Masan Consumer, WinCommerce, Masan MEATLife). Hưởng lợi từ sự hồi phục của sức mua nội địa và kế hoạch IPO Masan Consumer.",
       "quant_criteria": "Mô hình phòng thủ tiêu dùng thiết yếu kết hợp tăng trưởng bán lẻ hiện đại, dòng tiền hoạt động lớn.",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Không có thông tin bất thường gần đây"
+      "latest_headline": "Doanh nhân gây chú ý năm 2026: Ông Trịnh Văn Quyết, bà Nguyễn Thị Như Loan tái xuất, gia đình ông Phạm Nhật Vượng có thêm tỷ phú USD"
     },
     {
       "symbol": "VNM",
@@ -1639,9 +1639,9 @@
       "ai_radar_action": "Quan sát tín hiệu tích lũy cạn cung; Đưa vào Radar chờ phiên bùng nổ FTD",
       "selection_reason": "Doanh nghiệp độc quyền thu gom, vận chuyển và kinh doanh khí tự nhiên, khí hóa lỏng LNG tại Việt Nam. Vị thế tài chính cực kỳ vững mạnh, đóng vai trò trụ cột chiến lược năng lượng quốc gia và điều tiết VN-Index.",
       "quant_criteria": "Tỷ suất sinh lời cao, dự trữ tiền mặt hàng chục nghìn tỷ đồng, hưởng lợi từ Quy hoạch Điện VIII.",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_status": "THÔNG TIN BÌNH ỔN",
       "news_badge": "neutral",
-      "latest_headline": "Phía sau 220.000 chiếc ô tô và mạng lưới 17.000 nhà khoa học của Vingroup"
+      "latest_headline": "Không có thông tin bất thường gần đây"
     },
     {
       "symbol": "GMD",
@@ -1732,10 +1732,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 2610500,
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-          "news_status": "THÔNG TIN BÌNH ỔN",
+          "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Không có thông tin bất thường gần đây",
-          "news_action": "Duy trì khuyến nghị định lượng gốc",
+          "news_headline": "Doanh nhân gây chú ý năm 2026: Ông Trịnh Văn Quyết, bà Nguyễn Thị Như Loan tái xuất, gia đình ông Phạm Nhật Vượng có thêm tỷ phú USD",
+          "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
         {
@@ -1759,10 +1759,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 617800,
           "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 0.9x",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
+          "news_status": "THÔNG TIN BÌNH ỔN",
           "news_badge": "neutral",
-          "news_headline": "Phía sau 220.000 chiếc ô tô và mạng lưới 17.000 nhà khoa học của Vingroup",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
+          "news_headline": "Không có thông tin bất thường gần đây",
+          "news_action": "Duy trì khuyến nghị định lượng gốc",
           "news_score": 0.0
         }
       ],
@@ -1826,10 +1826,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 2610500,
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-          "news_status": "THÔNG TIN BÌNH ỔN",
+          "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Không có thông tin bất thường gần đây",
-          "news_action": "Duy trì khuyến nghị định lượng gốc",
+          "news_headline": "Doanh nhân gây chú ý năm 2026: Ông Trịnh Văn Quyết, bà Nguyễn Thị Như Loan tái xuất, gia đình ông Phạm Nhật Vượng có thêm tỷ phú USD",
+          "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
         {
@@ -1853,10 +1853,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 617800,
           "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 0.9x",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
+          "news_status": "THÔNG TIN BÌNH ỔN",
           "news_badge": "neutral",
-          "news_headline": "Phía sau 220.000 chiếc ô tô và mạng lưới 17.000 nhà khoa học của Vingroup",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
+          "news_headline": "Không có thông tin bất thường gần đây",
+          "news_action": "Duy trì khuyến nghị định lượng gốc",
           "news_score": 0.0
         }
       ],
@@ -1932,10 +1932,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 2610500,
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-          "news_status": "THÔNG TIN BÌNH ỔN",
+          "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Không có thông tin bất thường gần đây",
-          "news_action": "Duy trì khuyến nghị định lượng gốc",
+          "news_headline": "Doanh nhân gây chú ý năm 2026: Ông Trịnh Văn Quyết, bà Nguyễn Thị Như Loan tái xuất, gia đình ông Phạm Nhật Vượng có thêm tỷ phú USD",
+          "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
         {
@@ -1959,10 +1959,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 617800,
           "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 0.9x",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
+          "news_status": "THÔNG TIN BÌNH ỔN",
           "news_badge": "neutral",
-          "news_headline": "Phía sau 220.000 chiếc ô tô và mạng lưới 17.000 nhà khoa học của Vingroup",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
+          "news_headline": "Không có thông tin bất thường gần đây",
+          "news_action": "Duy trì khuyến nghị định lượng gốc",
           "news_score": 0.0
         }
       ],
@@ -1999,10 +1999,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 2610500,
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 0.9x | RS 42",
-          "news_status": "THÔNG TIN BÌNH ỔN",
+          "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Không có thông tin bất thường gần đây",
-          "news_action": "Duy trì khuyến nghị định lượng gốc",
+          "news_headline": "Doanh nhân gây chú ý năm 2026: Ông Trịnh Văn Quyết, bà Nguyễn Thị Như Loan tái xuất, gia đình ông Phạm Nhật Vượng có thêm tỷ phú USD",
+          "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
         {
@@ -2026,10 +2026,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 4013400,
           "technical_signal": "THẮT CHẶT BIÊN ĐỘ (VCP) | Biên độ co thắt Bollinger Squeeze cực hẹp | Cạn cung chờ bùng nổ | Vol 1.6x",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
+          "news_status": "THÔNG TIN BÌNH ỔN",
           "news_badge": "neutral",
-          "news_headline": "Chủ tịch TGDĐ Nguyễn Đức Tài: Ở tập đoàn tôi, cùng làm quản lý cửa hàng nhưng có người nhận 15 triệu, người có thể lĩnh 60 triệu đồng/tháng",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
+          "news_headline": "Không có thông tin bất thường gần đây",
+          "news_action": "Duy trì khuyến nghị định lượng gốc",
           "news_score": 0.0
         },
         {
@@ -2057,7 +2057,7 @@
           "news_badge": "pos",
           "news_headline": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
           "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
-          "news_score": 0.47
+          "news_score": 0.35
         },
         {
           "symbol": "MBB",
@@ -2080,10 +2080,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 16847700,
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.6x | RS 43",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
+          "news_status": "THÔNG TIN BÌNH ỔN",
           "news_badge": "neutral",
-          "news_headline": "Lãi suất ngân hàng Quân đội (MB) ngày 20/12: Gửi tiết kiệm kỳ hạn nào hưởng lãi suất cao nhất?",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
+          "news_headline": "Không có thông tin bất thường gần đây",
+          "news_action": "Duy trì khuyến nghị định lượng gốc",
           "news_score": 0.0
         },
         {
@@ -2109,7 +2109,7 @@
           "technical_signal": "PULLBACK MA20 | Test thành công hỗ trợ MA20/Nền 20D (+1.8% từ đáy) | Tỷ lệ R:R tối ưu",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+          "news_headline": "Dấu ấn “kép” của CUB đằng sau khoản vay quốc tế đầu tiên của ACB",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         }
