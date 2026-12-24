@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 08:05:34 (UTC+7)",
+  "last_updated": "2026-12-24 15:38:35 (UTC+7)",
   "trading_date": "2026-12-24",
   "vnindex": {
     "close": 1571.11,
@@ -35,7 +35,7 @@
     "red_flags_detected": 0,
     "catalysts_detected": 2,
     "system_verdict": "AN TOÀN",
-    "last_scanned": "2026-12-24 08:05:32"
+    "last_scanned": "2026-12-24 15:38:32"
   },
   "portfolio_summary": {
     "total_positions": 14,
@@ -330,8 +330,8 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.4x | RS 35",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral",
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos",
       "volume": 6251700
     },
     {
@@ -634,8 +634,8 @@
       "technical_reason": "Hiệu suất suy giảm -23.07%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-13",
@@ -930,8 +930,8 @@
       "technical_reason": "Hiệu suất suy giảm -23.07%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-13",
@@ -1061,15 +1061,15 @@
   "news_action_recommendations": {
     "catalysts": [
       {
-        "symbol": "HPG",
-        "sector": "Materials",
-        "net_sentiment": 0.2,
+        "symbol": "VCB",
+        "sector": "Banking",
+        "net_sentiment": 0.3,
         "sentiment_multiplier": 1.2,
         "status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
         "status_badge": "pos",
-        "latest_headline": "Tỷ phú Trần Đình Long bán hơn 4.000 chiếc \"hộp sắt\" chỉ trong 3 tháng, nhiều ông trùm trên thế giới tìm đến Việt Nam đặt mua",
+        "latest_headline": "Vietcombank chính thức khởi công trụ sở chính mới cao 35 tầng, lấy ý tưởng từ ruộng bậc thang, vị trí ba mặt tiền tại Cầu Giấy",
         "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin",
-        "news_count": 3,
+        "news_count": 2,
         "re_eval_note": ""
       },
       {
@@ -1100,13 +1100,13 @@
         "re_eval_note": ""
       },
       {
-        "symbol": "VCB",
-        "sector": "Banking",
+        "symbol": "HPG",
+        "sector": "Materials",
         "net_sentiment": 0.0,
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "VCBNeo đồng hành cùng khách hàng tối ưu tài chính dịp cuối năm",
+        "latest_headline": "Tỷ phú Trần Đình Long bán hơn 4.000 chiếc \"hộp sắt\" chỉ trong 3 tháng, nhiều ông trùm trên thế giới tìm đến Việt Nam đặt mua",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
         "news_count": 2,
         "re_eval_note": ""
@@ -1142,9 +1142,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Buồn: Cổ phiếu MB, ACB, VPBank, Techcombank, HDBank đều xuống dưới 20.000 đồng, chỉ còn 6 mã ngân hàng trên mức này",
+        "latest_headline": "Ngày 24/12, gửi dưới 1 tỷ đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 3,
+        "news_count": 4,
         "re_eval_note": ""
       },
       {
@@ -1303,8 +1303,8 @@
       "ai_radar_action": "Chưa kích hoạt điểm mua an toàn; Tuân thủ kỷ luật 100% tiền mặt phòng thủ",
       "selection_reason": "Doanh nghiệp sản xuất thép số 1 Đông Nam Á, thanh khoản cao nhất toàn thị trường (thường xuyên >15-30M cp/phiên). Hưởng lợi từ chu kỳ giải ngân đầu tư công hạ tầng và đại dự án Dung Quất 2. Dòng tiền ngoại và tổ chức quan tâm đặc biệt.",
       "quant_criteria": "Thanh khoản top 1 VN30, Beta cao theo sóng hồi, biên lợi nhuận cải thiện theo chu kỳ phục hồi giá thép HRC.",
-      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
-      "news_badge": "pos",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
+      "news_badge": "neutral",
       "latest_headline": "Tỷ phú Trần Đình Long bán hơn 4.000 chiếc \"hộp sắt\" chỉ trong 3 tháng, nhiều ông trùm trên thế giới tìm đến Việt Nam đặt mua"
     },
     {
@@ -1331,9 +1331,9 @@
       "ai_radar_action": "Chưa kích hoạt điểm mua an toàn; Tuân thủ kỷ luật 100% tiền mặt phòng thủ",
       "selection_reason": "Định chế tài chính số 1 Việt Nam, điều tiết tỷ trọng lớn nhất chỉ số VN-Index. Chất lượng tài sản dẫn đầu toàn ngành (nợ xấu NPL thấp nhất, tỷ lệ bao phủ nợ xấu cao nhất hệ thống ngân hàng).",
       "quant_criteria": "Vốn hóa số 1, trụ đỡ tâm lý điều tiết thị trường, sức khỏe tài chính chuẩn mực Basel III.",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral",
-      "latest_headline": "VCBNeo đồng hành cùng khách hàng tối ưu tài chính dịp cuối năm"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos",
+      "latest_headline": "Vietcombank chính thức khởi công trụ sở chính mới cao 35 tầng, lấy ý tưởng từ ruộng bậc thang, vị trí ba mặt tiền tại Cầu Giấy"
     },
     {
       "symbol": "MBB",
@@ -1417,7 +1417,7 @@
       "quant_criteria": "ROE ổn định 22-25%, hồ sơ rủi ro tín dụng sạch, cổ tức tiền mặt và cổ phiếu đều đặn hàng năm.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Buồn: Cổ phiếu MB, ACB, VPBank, Techcombank, HDBank đều xuống dưới 20.000 đồng, chỉ còn 6 mã ngân hàng trên mức này"
+      "latest_headline": "Ngày 24/12, gửi dưới 1 tỷ đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?"
     },
     {
       "symbol": "SSI",
@@ -2053,11 +2053,11 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 6251700,
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.4x | RS 35",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
-          "news_badge": "neutral",
-          "news_headline": "VCBNeo đồng hành cùng khách hàng tối ưu tài chính dịp cuối năm",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
-          "news_score": 0.0
+          "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+          "news_badge": "pos",
+          "news_headline": "Vietcombank chính thức khởi công trụ sở chính mới cao 35 tầng, lấy ý tưởng từ ruộng bậc thang, vị trí ba mặt tiền tại Cầu Giấy",
+          "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
+          "news_score": 0.3
         },
         {
           "symbol": "MBB",
@@ -2109,14 +2109,12 @@
           "technical_signal": "TÍCH LŨY CẠN CUNG | Cân bằng cung cầu vùng hỗ trợ | Vol 1.9x | RS 41",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Buồn: Cổ phiếu MB, ACB, VPBank, Techcombank, HDBank đều xuống dưới 20.000 đồng, chỉ còn 6 mã ngân hàng trên mức này",
+          "news_headline": "Ngày 24/12, gửi dưới 1 tỷ đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         }
       ],
-      "news_notes": {
-        "HPG": "ĐIỀU CHỈNH TIN TỨC: Hệ số 1.20x (ĐỘNG LỰC TÍCH CỰC (CATALYST))"
-      }
+      "news_notes": {}
     },
     "AI_Advisor_Turtle_Donchian": {
       "name": "AI_Advisor_Turtle_Donchian",
