@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 08:24:16",
+  "last_updated": "2026-12-25 15:51:59",
   "total_news_scanned": 160,
   "red_flags_detected": 0,
   "catalysts_detected": 1,
@@ -7,16 +7,45 @@
   "symbols_sentiment": {
     "FPT": {
       "symbol": "FPT",
-      "news_count": 0,
+      "news_count": 3,
       "net_sentiment": 0.0,
-      "status": "THÔNG TIN BÌNH ỔN",
+      "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "Không có thông tin bất thường gần đây",
+      "latest_headline": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
       "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Duy trì khuyến nghị định lượng gốc",
-      "sentiment_multiplier": 1.0
+      "action_desc": "Duy trì tỷ trọng khuyến nghị",
+      "sentiment_multiplier": 1.0,
+      "related_news": [
+        {
+          "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+          "date": "Fri, 25 Dec 26 15:45:00 +0700",
+          "source": "CafeF Thị Trường",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn"
+        },
+        {
+          "title": "Chuyên gia FPT dùng AI \"soi\" phần mềm của Microsoft, tìm ra 3 lỗ hổng: Có lỗi nằm ngay trong bộ Office hàng triệu người dùng mỗi ngày",
+          "date": "Fri, 25 Dec 26 18:53:00 +0700",
+          "source": "CafeF Doanh Nghiệp (CBTT)",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/chuyen-gia-fpt-dung-ai-soi-phan-mem-cua-microsoft-tim-ra-3-lo-hong-co-loi-nam-ngay-trong-bo-office-hang-trieu-nguoi-dung-moi-ngay-188261225183105.chn"
+        },
+        {
+          "title": "SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số",
+          "date": "Fri, 25 Dec 26 18:51:00 +0700",
+          "source": "CafeF Doanh Nghiệp (CBTT)",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://cafef.vn/sbi-holdings-fpt-gelex-va-vixex-bat-tay-hop-tac-mo-duong-cho-mot-thuong-vu-bom-tan-trong-linh-vuc-tai-san-so-188261225185145207.chn"
+        }
+      ]
     },
     "HPG": {
       "symbol": "HPG",
@@ -26,20 +55,11 @@
       "status_badge": "neutral",
       "has_red_flag": false,
       "has_catalyst": false,
-      "latest_headline": "\"Kho báu\" lớn nhất Đông Nam Á được hai tỷ phú Phạm Nhật Vượng và Trần Đình Long quan tâm có diễn biến mới",
+      "latest_headline": "Tỷ phú Trần Đình Long bán hơn 4.000 chiếc \"hộp sắt\" chỉ trong 3 tháng, nhiều ông trùm trên thế giới tìm đến Việt Nam đặt mua",
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Duy trì tỷ trọng khuyến nghị",
       "sentiment_multiplier": 1.0,
       "related_news": [
-        {
-          "title": "\"Kho báu\" lớn nhất Đông Nam Á được hai tỷ phú Phạm Nhật Vượng và Trần Đình Long quan tâm có diễn biến mới",
-          "date": "Fri, 25 Dec 26 11:17:00 +0700",
-          "source": "CafeF Thị Trường",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/kho-bau-lon-nhat-dong-nam-a-duoc-hai-ty-phu-pham-nhat-vuong-va-tran-dinh-long-quan-tam-co-dien-bien-moi-188261225111729917.chn"
-        },
         {
           "title": "Tỷ phú Trần Đình Long bán hơn 4.000 chiếc \"hộp sắt\" chỉ trong 3 tháng, nhiều ông trùm trên thế giới tìm đến Việt Nam đặt mua",
           "date": "Thu, 24 Dec 26 13:19:00 +0700",
@@ -48,6 +68,15 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/ty-phu-tran-dinh-long-ban-hon-4000-chiec-hop-sat-chi-trong-3-thang-nhieu-ong-trum-tren-the-gioi-tim-den-viet-nam-dat-mua-188261224131936335.chn"
+        },
+        {
+          "title": "Dòng tiền tìm đến cổ phiếu thép",
+          "date": "Fri, 25 Dec 2026 15:45:42 +0700",
+          "source": "VnExpress Kinh Doanh",
+          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+          "sentiment_score": 0.0,
+          "sentiment_label": "TRUNG TÍNH",
+          "link": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html"
         },
         {
           "title": "Tỷ phú Trần Đình Long, ông Trần Bá Dương góp vốn lập công ty điện",
@@ -135,7 +164,7 @@
     },
     "TCB": {
       "symbol": "TCB",
-      "news_count": 5,
+      "news_count": 4,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
@@ -172,15 +201,6 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/buon-co-phieu-mb-acb-vpbank-techcombank-hdbank-deu-xuong-duoi-20000-dong-chi-con-6-ma-ngan-hang-tren-muc-nay-188261224104251642.chn"
-        },
-        {
-          "title": "Giáng sinh tại Techcombank: Khi bản sắc Việt hoà nhịp cùng nghệ thuật đương đại",
-          "date": "Wed, 23 Dec 26 20:00:00 +0700",
-          "source": "CafeF Tài Chính Ngân Hàng",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/giang-sinh-tai-techcombank-khi-ban-sac-viet-hoa-nhip-cung-nghe-thuat-duong-dai-188261223200035165.chn"
         },
         {
           "title": "Techcom Life ra mắt chương trình đặc quyền 'sống trọn'",
@@ -300,7 +320,7 @@
     },
     "MSN": {
       "symbol": "MSN",
-      "news_count": 3,
+      "news_count": 2,
       "net_sentiment": 0.0,
       "status": "THÔNG TIN ỔN ĐỊNH",
       "status_badge": "neutral",
@@ -328,15 +348,6 @@
           "sentiment_score": 0.0,
           "sentiment_label": "TRUNG TÍNH",
           "link": "https://cafef.vn/ty-phu-nguyen-dang-quang-gui-thong-diep-dac-biet-188261225123934421.chn"
-        },
-        {
-          "title": "Phía sau 72,3 tỷ bữa ăn và 2,3 tỷ lượt mua sắm: Hành trình 30 năm phụng sự của Masan",
-          "date": "Thu, 24 Dec 26 13:30:00 +0700",
-          "source": "CafeF Doanh Nghiệp (CBTT)",
-          "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-          "sentiment_score": 0.0,
-          "sentiment_label": "TRUNG TÍNH",
-          "link": "https://cafef.vn/phia-sau-723-ty-bua-an-va-23-ty-luot-mua-sam-hanh-trinh-30-nam-phung-su-cua-masan-188261224113611271.chn"
         }
       ]
     },
@@ -493,25 +504,6 @@
       "published_date": "Thu, 24 Dec 26 15:13:00 +0700"
     },
     {
-      "title": "Hàng loạt vi phạm tại Tổng Công ty Đầu tư và Phát triển nhà Hà Nội",
-      "description": "Thanh tra Chính phủ chỉ ra hàng loạt vi phạm tại Tổng Công ty Đầu tư và Phát triển nhà Hà Nội trong quản lý vốn, tài sản, đầu tư góp vốn và giám sát tài chính. Thanh tra Chính phủ kiến nghị UBND và Chủ tịch UBND TP. Hà Nội rà soát, xác định lại vốn điều lệ của tổng công ty này.",
-      "source": "CafeF Thị Trường",
-      "symbols": [],
-      "category": "CẢNH BÁO RỦI RO / BẤT THƯỜNG",
-      "sentiment_score": -0.7,
-      "sentiment_label": "CẢNH BÁO NGUY HIỂM",
-      "sentiment_badge": "neg-danger",
-      "is_red_flag": true,
-      "is_catalyst": false,
-      "triggers_found": [
-        "thanh tra"
-      ],
-      "re_eval_action": "EMERGENCY_SELL",
-      "action_desc": "Loại bỏ / Phủ quyết lập tức khỏi danh mục (Red Flag)",
-      "link": "https://cafef.vn/hang-loat-vi-pham-tai-tong-cong-ty-dau-tu-va-phat-trien-nha-ha-noi-188261224110151471.chn",
-      "published_date": "Thu, 24 Dec 26 11:05:00 +0700"
-    },
-    {
       "title": "Giám đốc công ty bị điều tra vì rao bán 'suất ngoại giao' nhà ở xã hội",
       "description": "Giám đốc doanh nghiệp bị điều tra vì rao bán “suất ngoại giao” nhà ở xã hội tại hàng loạt dự án ở Hà Nội, sử dụng chiêu thức ký hợp đồng tư vấn để lừa đảo, chiếm đoạt tiền của người dân.",
       "source": "CafeF Doanh Nghiệp (CBTT)",
@@ -567,25 +559,6 @@
       "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
       "link": "https://cafef.vn/can-tho-khoi-cong-nha-may-dien-gio-hon-910-ty-dong-188261224140013896.chn",
       "published_date": "Thu, 24 Dec 26 14:52:00 +0700"
-    },
-    {
-      "title": "Hai anh em họ Phùng đứng đầu Tập đoàn Công nghệ G-Group và F88",
-      "description": "Người em đứng đầu tập đoàn công nghệ vừa khởi công dự án gần 7.600 tỷ đồng tại Hòa Lạc, người anh điều hành doanh nghiệp tài chính sở hữu mạng lưới 1.000 phòng giao dịch trên toàn quốc.",
-      "source": "CafeF Doanh Nghiệp (CBTT)",
-      "symbols": [],
-      "category": "ĐỘNG LỰC TĂNG TRƯỞNG (CATALYST)",
-      "sentiment_score": 0.6,
-      "sentiment_label": "TÍCH CỰC MẠNH",
-      "sentiment_badge": "pos",
-      "is_red_flag": false,
-      "is_catalyst": true,
-      "triggers_found": [
-        "khởi công"
-      ],
-      "re_eval_action": "STRONG_BUY_CATALYST",
-      "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin hỗ trợ",
-      "link": "https://cafef.vn/hai-anh-em-trong-gia-dinh-ho-phung-cung-lam-chu-tich-anh-dieu-hanh-chuoi-cam-do-1000-chi-nhanh-em-dung-dau-tap-doan-vua-khoi-cong-du-an-7600-ty-dong-188261224111956014.chn",
-      "published_date": "Thu, 24 Dec 26 13:12:00 +0700"
     },
     {
       "title": "Vietcombank chính thức khởi công trụ sở chính mới cao 35 tầng, lấy ý tưởng từ ruộng bậc thang, vị trí ba mặt tiền tại Cầu Giấy",
@@ -645,23 +618,6 @@
       "published_date": "Thu, 24 Dec 26 13:33:00 +0700"
     },
     {
-      "title": "Dự báo lãi suất năm 2027: Khó giảm, không loại trừ khả năng tăng",
-      "description": "Trong bối cảnh nhu cầu vốn phục vụ mục tiêu tăng trưởng kinh tế hai con số tiếp tục gia tăng, trong khi dư địa bổ sung thanh khoản cho hệ thống ngân hàng ngày càng hạn chế, các chuyên gia nhận định lãi suất sẽ khó giảm trong năm 2027 và kỳ vọng chi phí vốn sẽ được cải thiện trong giai đoạn 2028-2029.",
-      "source": "CafeF Tài Chính Ngân Hàng",
-      "symbols": [],
-      "category": "VĨ MÔ & CHÍNH SÁCH TIỀN TỆ",
-      "sentiment_score": 0.1,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/du-bao-lai-suat-nam-2027-kho-giam-khong-loai-tru-kha-nang-tang-188261223161801202.chn",
-      "published_date": "Wed, 23 Dec 26 16:17:00 +0700"
-    },
-    {
       "title": "Thủ tướng: Không gây sức ép hạ lãi suất, đẩy mạnh tín dụng để tăng trưởng",
       "description": "Thủ tướng Lê Minh Hưng cho biết Chính phủ không gây sức ép buộc ngân hàng hạ lãi suất, tăng tín dụng để phục vụ tăng trưởng, nhưng yêu cầu chủ động dẫn dắt thị trường.",
       "source": "VnExpress Kinh Doanh",
@@ -677,6 +633,98 @@
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
       "link": "https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html",
       "published_date": "Thu, 24 Dec 2026 23:20:27 +0700"
+    },
+    {
+      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+      "description": "Giao dịch tự doanh phiên 25/12 ghi nhận sự đột biến tại cổ phiếu HCM, trong khi EIB và STB trở thành tâm điểm mua ròng của khối này.",
+      "source": "CafeF Thị Trường",
+      "symbols": [
+        "HCM",
+        "STB"
+      ],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+      "published_date": "Fri, 25 Dec 26 17:09:00 +0700"
+    },
+    {
+      "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+      "description": "Nhà ở xã hội tại dự án FLC Premier Parc (Hà Nội) có giá từ khoảng 1,4 tỷ đồng/căn, dự kiến nhận hồ sơ đăng ký từ ngày 21/1/2027. Tuy nhiên, người mua phải đáp ứng các điều kiện về đối tượng, nhà ở và thu nhập theo quy định.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+      "published_date": "Fri, 25 Dec 26 16:50:00 +0700"
+    },
+    {
+      "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+      "description": "Thông qua việc tích hợp dịch vụ gọi xe Green SM trên ứng dụng Hà Nội Metro, hành khách có thể vừa tra cứu được lịch trình tàu, vừa đặt được xe điện Green SM để di chuyển từ nhà tới ga hoặc từ ga tới điểm đến cuối cùng, giúp hoàn tất một chu trình di chuyển thuận tiện, liền mạch và không phát thải.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+      "published_date": "Fri, 25 Dec 26 15:50:00 +0700"
+    },
+    {
+      "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+      "description": "Ở chiều mua, FPT dẫn đầu với giá trị gần 92 tỷ đồng. Hai cổ phiếu ngân hàng CTG và STB được mua ròng lần lượt 68 tỷ đồng và 62 tỷ đồng.",
+      "source": "CafeF Thị Trường",
+      "symbols": [
+        "CTG",
+        "FPT",
+        "STB"
+      ],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+      "published_date": "Fri, 25 Dec 26 15:45:00 +0700"
+    },
+    {
+      "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+      "description": "MBS Research đánh giá xây dựng hạ tầng là động lực tăng trưởng chính của ngành xây dựng, song triển vọng lợi nhuận quý IV/2026 giữa các doanh nghiệp có sự phân hóa.",
+      "source": "CafeF Thị Trường",
+      "symbols": [],
+      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
+      "sentiment_score": 0.0,
+      "sentiment_label": "TRUNG TÍNH",
+      "sentiment_badge": "neutral",
+      "is_red_flag": false,
+      "is_catalyst": false,
+      "triggers_found": [],
+      "re_eval_action": "SAFE_HOLD",
+      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
+      "link": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+      "published_date": "Fri, 25 Dec 26 15:44:00 +0700"
     },
     {
       "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
@@ -785,13 +833,10 @@
       "published_date": "Fri, 25 Dec 26 12:27:00 +0700"
     },
     {
-      "title": "\"Kho báu\" lớn nhất Đông Nam Á được hai tỷ phú Phạm Nhật Vượng và Trần Đình Long quan tâm có diễn biến mới",
+      "title": "\"Kho báu\" 544 triệu tấn lớn nhất Đông Nam Á tại Hà Tĩnh có diễn biến mới",
       "description": "Được phát hiện từ năm 1960, mỏ sắt Thạch Khê có trữ lượng khoảng 544 triệu tấn quặng, được đánh giá là mỏ sắt lớn nhất Đông Nam Á.",
       "source": "CafeF Thị Trường",
-      "symbols": [
-        "HPG",
-        "VIC"
-      ],
+      "symbols": [],
       "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
       "sentiment_score": 0.0,
       "sentiment_label": "TRUNG TÍNH",
@@ -801,7 +846,7 @@
       "triggers_found": [],
       "re_eval_action": "SAFE_HOLD",
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/kho-bau-lon-nhat-dong-nam-a-duoc-hai-ty-phu-pham-nhat-vuong-va-tran-dinh-long-quan-tam-co-dien-bien-moi-188261225111729917.chn",
+      "link": "https://cafef.vn/kho-bau-544-trieu-tan-lon-nhat-dong-nam-a-tai-ha-tinh-co-dien-bien-moi-188261225111729917.chn",
       "published_date": "Fri, 25 Dec 26 11:17:00 +0700"
     },
     {
@@ -1081,45 +1126,6 @@
       "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
       "link": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
       "published_date": "Thu, 24 Dec 26 15:05:00 +0700"
-    },
-    {
-      "title": "Dat Xanh Services đón cổ đông lớn mới",
-      "description": "Sau khi mua vào 4,05 triệu cổ phiếu DXS, New Co Investment đã tăng sở hữu lên 5,26% vốn và trở thành cổ đông lớn tại Dat Xanh Services.",
-      "source": "CafeF Thị Trường",
-      "symbols": [
-        "DXS",
-        "VIC"
-      ],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/dat-xanh-services-don-co-dong-lon-moi-188261224132012441.chn",
-      "published_date": "Thu, 24 Dec 26 13:20:00 +0700"
-    },
-    {
-      "title": "Tỷ phú Trần Đình Long bán hơn 4.000 chiếc \"hộp sắt\" chỉ trong 3 tháng, nhiều ông trùm trên thế giới tìm đến Việt Nam đặt mua",
-      "description": "Từ lô hàng đầu tiên chỉ 100 chiếc, sản phẩm được sản xuất tại nhà máy lớn nhất Đông Nam Á của tỷ phú Trần Đình Long đã lọt vào mắt xanh của hàng loạt tên tuổi đình đám đến từ Pháp, Đức, Mỹ.",
-      "source": "CafeF Thị Trường",
-      "symbols": [
-        "HPG"
-      ],
-      "category": "THỊ TRƯỜNG CHỨNG KHOÁN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "TRUNG TÍNH",
-      "sentiment_badge": "neutral",
-      "is_red_flag": false,
-      "is_catalyst": false,
-      "triggers_found": [],
-      "re_eval_action": "SAFE_HOLD",
-      "action_desc": "Thông tin bình ổn / Duy trì chiến lược",
-      "link": "https://cafef.vn/ty-phu-tran-dinh-long-ban-hon-4000-chiec-hop-sat-chi-trong-3-thang-nhieu-ong-trum-tren-the-gioi-tim-den-viet-nam-dat-mua-188261224131936335.chn",
-      "published_date": "Thu, 24 Dec 26 13:19:00 +0700"
     }
   ]
 }
