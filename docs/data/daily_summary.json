@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 08:51:43 (UTC+7)",
+  "last_updated": "2026-12-30 16:39:54 (UTC+7)",
   "trading_date": "2026-12-30",
   "vnindex": {
     "close": 1574.46,
@@ -33,9 +33,9 @@
   "news_radar": {
     "total_news_scanned": 160,
     "red_flags_detected": 0,
-    "catalysts_detected": 0,
+    "catalysts_detected": 1,
     "system_verdict": "AN TOÀN",
-    "last_scanned": "2026-12-30 08:51:41"
+    "last_scanned": "2026-12-30 16:39:52"
   },
   "portfolio_summary": {
     "total_positions": 14,
@@ -66,8 +66,8 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 15) | Phân kỳ động lượng dương MACD/RSI",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral",
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos",
       "volume": 16214900
     },
     {
@@ -138,8 +138,8 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 15) | Phân kỳ động lượng dương MACD/RSI",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral",
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos",
       "volume": 16214900
     },
     {
@@ -210,8 +210,8 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 15) | Phân kỳ động lượng dương MACD/RSI",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral",
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos",
       "volume": 16214900
     },
     {
@@ -306,7 +306,7 @@
       "status_badge": "neg",
       "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
       "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 30) | Phân kỳ động lượng dương MACD/RSI",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
       "volume": 903200
     },
@@ -403,8 +403,8 @@
       "technical_reason": "Hiệu suất suy giảm -43.83%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-02",
@@ -466,8 +466,8 @@
       "technical_reason": "Hiệu suất suy giảm -43.81%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-05",
@@ -529,8 +529,8 @@
       "technical_reason": "Hiệu suất suy giảm -43.81%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-08",
@@ -613,7 +613,7 @@
       "technical_reason": "Hiệu suất suy giảm -15.17%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -699,8 +699,8 @@
       "technical_reason": "Hiệu suất suy giảm -43.83%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-02",
@@ -762,8 +762,8 @@
       "technical_reason": "Hiệu suất suy giảm -43.81%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-05",
@@ -825,8 +825,8 @@
       "technical_reason": "Hiệu suất suy giảm -43.81%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos"
     },
     {
       "id": "SIG-SELL-08",
@@ -909,7 +909,7 @@
       "technical_reason": "Hiệu suất suy giảm -15.17%, chạm ngưỡng kỷ luật dừng lỗ",
       "advisor_rationale": "Cắt lỗ dứt khoát -4.5% để triệt tiêu nguy cơ sụt giảm tài sản lớn (Max Drawdown)",
       "action_advice": "Bán toàn bộ vị thế, thu hồi 100% tiền mặt phòng thủ",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral"
     },
     {
@@ -1059,7 +1059,20 @@
     }
   },
   "news_action_recommendations": {
-    "catalysts": [],
+    "catalysts": [
+      {
+        "symbol": "TCB",
+        "sector": "Banking",
+        "net_sentiment": 0.15,
+        "sentiment_multiplier": 1.2,
+        "status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+        "status_badge": "pos",
+        "latest_headline": "Techcombank hoàn tất nâng cấp ngân hàng lõi trên nền tảng điện toán đám mây",
+        "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin",
+        "news_count": 4,
+        "re_eval_note": ""
+      }
+    ],
     "red_flags": [],
     "cautions": [
       {
@@ -1093,7 +1106,7 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Thêm nhiều ngân hàng mới được thành lập",
+        "latest_headline": "Từ 1/1/2027, tài khoản Vietcombank tự động trừ từ 18.000 đồng/tháng với những khách hàng sau",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
         "news_count": 5,
         "re_eval_note": ""
@@ -1108,18 +1121,6 @@
         "latest_headline": "Không có thông tin bất thường gần đây",
         "action_desc": "Duy trì khuyến nghị định lượng gốc",
         "news_count": 0,
-        "re_eval_note": ""
-      },
-      {
-        "symbol": "TCB",
-        "sector": "Banking",
-        "net_sentiment": 0.0,
-        "sentiment_multiplier": 1.0,
-        "status": "THÔNG TIN ỔN ĐỊNH",
-        "status_badge": "neutral",
-        "latest_headline": "Thêm nhiều ngân hàng mới được thành lập",
-        "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 3,
         "re_eval_note": ""
       },
       {
@@ -1175,11 +1176,11 @@
         "sector": "Retail",
         "net_sentiment": 0.0,
         "sentiment_multiplier": 1.0,
-        "status": "THÔNG TIN BÌNH ỔN",
+        "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Không có thông tin bất thường gần đây",
-        "action_desc": "Duy trì khuyến nghị định lượng gốc",
-        "news_count": 0,
+        "latest_headline": "Hợp tác Điện máy XANH – Samsung 2027: Mở rộng lựa chọn sản phẩm, nâng tầm trải nghiệm khách hàng cùng Galaxy AI",
+        "action_desc": "Duy trì tỷ trọng khuyến nghị",
+        "news_count": 1,
         "re_eval_note": ""
       },
       {
@@ -1244,9 +1245,9 @@
       }
     ],
     "summary": {
-      "total_catalysts": 0,
+      "total_catalysts": 1,
       "total_red_flags": 0,
-      "total_cautions": 15
+      "total_cautions": 14
     }
   },
   "watchlist_items": [
@@ -1332,7 +1333,7 @@
       "quant_criteria": "Vốn hóa số 1, trụ đỡ tâm lý điều tiết thị trường, sức khỏe tài chính chuẩn mực Basel III.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Thêm nhiều ngân hàng mới được thành lập"
+      "latest_headline": "Từ 1/1/2027, tài khoản Vietcombank tự động trừ từ 18.000 đồng/tháng với những khách hàng sau"
     },
     {
       "symbol": "MBB",
@@ -1386,9 +1387,9 @@
       "ai_radar_action": "Quan sát tín hiệu tích lũy cạn cung; Đưa vào Radar chờ phiên bùng nổ FTD",
       "selection_reason": "Ngân hàng tư nhân dẫn đầu về năng lực vốn và quản trị tài sản cá nhân giàu có. Hưởng lợi từ sự phục hồi của thị trường bất động sản, trái phiếu doanh nghiệp và hệ sinh thái khách hàng cao cấp.",
       "quant_criteria": "Tỷ lệ an toàn vốn CAR cao nhất ngành (>15%), biên lãi thuần NIM phục hồi, giao dịch sôi động.",
-      "news_status": "THÔNG TIN ỔN ĐỊNH",
-      "news_badge": "neutral",
-      "latest_headline": "Thêm nhiều ngân hàng mới được thành lập"
+      "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+      "news_badge": "pos",
+      "latest_headline": "Techcombank hoàn tất nâng cấp ngân hàng lõi trên nền tảng điện toán đám mây"
     },
     {
       "symbol": "ACB",
@@ -1526,9 +1527,9 @@
       "ai_radar_action": "Quan sát tín hiệu tích lũy cạn cung; Đưa vào Radar chờ phiên bùng nổ FTD",
       "selection_reason": "Chuỗi bán lẻ đa ngành số 1 Việt Nam (Thế Giới Di Động, Điện Máy Xanh, Bách Hóa Xanh, An Khang). Tái cấu trúc thành công chuỗi Bách Hóa Xanh đạt điểm hòa vốn và bước vào chu kỳ đóng góp lợi nhuận ròng tăng tốc.",
       "quant_criteria": "Doanh thu tăng trưởng sau tái cấu trúc, dòng tiền FCF mạnh, cổ phiếu phục hồi chu kỳ tiêu dùng.",
-      "news_status": "THÔNG TIN BÌNH ỔN",
+      "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Không có thông tin bất thường gần đây"
+      "latest_headline": "Hợp tác Điện máy XANH – Samsung 2027: Mở rộng lựa chọn sản phẩm, nâng tầm trải nghiệm khách hàng cùng Galaxy AI"
     },
     {
       "symbol": "MSN",
@@ -1704,11 +1705,11 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 16214900,
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 15) | Phân kỳ động lượng dương MACD/RSI",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
-          "news_badge": "neutral",
-          "news_headline": "Thêm nhiều ngân hàng mới được thành lập",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
-          "news_score": 0.0
+          "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+          "news_badge": "pos",
+          "news_headline": "Techcombank hoàn tất nâng cấp ngân hàng lõi trên nền tảng điện toán đám mây",
+          "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
+          "news_score": 0.15
         },
         {
           "symbol": "MSN",
@@ -1798,11 +1799,11 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 16214900,
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 15) | Phân kỳ động lượng dương MACD/RSI",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
-          "news_badge": "neutral",
-          "news_headline": "Thêm nhiều ngân hàng mới được thành lập",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
-          "news_score": 0.0
+          "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+          "news_badge": "pos",
+          "news_headline": "Techcombank hoàn tất nâng cấp ngân hàng lõi trên nền tảng điện toán đám mây",
+          "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
+          "news_score": 0.15
         },
         {
           "symbol": "MSN",
@@ -1904,11 +1905,11 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 16214900,
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 15) | Phân kỳ động lượng dương MACD/RSI",
-          "news_status": "THÔNG TIN ỔN ĐỊNH",
-          "news_badge": "neutral",
-          "news_headline": "Thêm nhiều ngân hàng mới được thành lập",
-          "news_action": "Duy trì tỷ trọng khuyến nghị",
-          "news_score": 0.0
+          "news_status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
+          "news_badge": "pos",
+          "news_headline": "Techcombank hoàn tất nâng cấp ngân hàng lõi trên nền tảng điện toán đám mây",
+          "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
+          "news_score": 0.15
         },
         {
           "symbol": "MSN",
@@ -2025,10 +2026,10 @@
           "action_advice": "Gần ngưỡng cắt lỗ -4.5%, sẵn sàng hạ tỷ trọng",
           "volume": 903200,
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 30) | Phân kỳ động lượng dương MACD/RSI",
-          "news_status": "THÔNG TIN BÌNH ỔN",
+          "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Không có thông tin bất thường gần đây",
-          "news_action": "Duy trì khuyến nghị định lượng gốc",
+          "news_headline": "Hợp tác Điện máy XANH – Samsung 2027: Mở rộng lựa chọn sản phẩm, nâng tầm trải nghiệm khách hàng cùng Galaxy AI",
+          "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
         {
@@ -2054,7 +2055,7 @@
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 22) | Phân kỳ động lượng dương MACD/RSI",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Thêm nhiều ngân hàng mới được thành lập",
+          "news_headline": "Từ 1/1/2027, tài khoản Vietcombank tự động trừ từ 18.000 đồng/tháng với những khách hàng sau",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -2113,7 +2114,9 @@
           "news_score": 0.0
         }
       ],
-      "news_notes": {}
+      "news_notes": {
+        "TCB": "ĐIỀU CHỈNH TIN TỨC: Hệ số 1.20x (ĐỘNG LỰC TÍCH CỰC (CATALYST))"
+      }
     },
     "AI_Advisor_Turtle_Donchian": {
       "name": "AI_Advisor_Turtle_Donchian",
