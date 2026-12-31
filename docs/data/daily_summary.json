@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 08:50:59 (UTC+7)",
+  "last_updated": "2026-12-31 16:49:59 (UTC+7)",
   "trading_date": "2026-12-31",
   "vnindex": {
     "close": 1579.95,
@@ -35,7 +35,7 @@
     "red_flags_detected": 0,
     "catalysts_detected": 2,
     "system_verdict": "AN TOÀN",
-    "last_scanned": "2026-12-31 08:50:57"
+    "last_scanned": "2026-12-31 16:49:57"
   },
   "portfolio_summary": {
     "total_positions": 14,
@@ -1063,25 +1063,25 @@
       {
         "symbol": "VCB",
         "sector": "Banking",
-        "net_sentiment": 0.08,
+        "net_sentiment": 0.09,
         "sentiment_multiplier": 1.2,
         "status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
         "status_badge": "pos",
         "latest_headline": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
         "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin",
-        "news_count": 9,
+        "news_count": 8,
         "re_eval_note": ""
       },
       {
         "symbol": "TCB",
         "sector": "Banking",
-        "net_sentiment": 0.1,
+        "net_sentiment": 0.09,
         "sentiment_multiplier": 1.2,
         "status": "ĐỘNG LỰC TÍCH CỰC (CATALYST)",
         "status_badge": "pos",
         "latest_headline": "Con dâu tỷ phú Hồ Hùng Anh rời ghế Tổng Giám đốc Masterise Retail Hà Nội",
         "action_desc": "Ưu tiên giải ngân / Đón sóng thông tin",
-        "news_count": 6,
+        "news_count": 7,
         "re_eval_note": ""
       }
     ],
@@ -1108,7 +1108,7 @@
         "status_badge": "neutral",
         "latest_headline": "Hòa Phát của tỷ phú Trần Đình Long chế tạo thành công loại thép đặc chủng dùng cho ô tô, lần đầu tiên tại Việt Nam",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 1,
+        "news_count": 2,
         "re_eval_note": ""
       },
       {
@@ -1190,9 +1190,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Từ cột mốc Huân chương Lao động hạng Nhất, Masan hướng đến chặng đường phát triển mới",
+        "latest_headline": "MSR được vinh danh trong Top 100 Sao Vàng Đất Việt 2026",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 2,
+        "news_count": 1,
         "re_eval_note": ""
       },
       {
@@ -1202,9 +1202,9 @@
         "sentiment_multiplier": 1.0,
         "status": "THÔNG TIN ỔN ĐỊNH",
         "status_badge": "neutral",
-        "latest_headline": "Chân dung nữ ứng viên thay thế CEO Mai Kiều Liên tại Vinamilk",
+        "latest_headline": "Vinamilk chính thức chốt ngày miễn nhiệm Tổng Giám đốc Mai Kiều Liên",
         "action_desc": "Duy trì tỷ trọng khuyến nghị",
-        "news_count": 4,
+        "news_count": 2,
         "re_eval_note": ""
       },
       {
@@ -1557,7 +1557,7 @@
       "quant_criteria": "Mô hình phòng thủ tiêu dùng thiết yếu kết hợp tăng trưởng bán lẻ hiện đại, dòng tiền hoạt động lớn.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Từ cột mốc Huân chương Lao động hạng Nhất, Masan hướng đến chặng đường phát triển mới"
+      "latest_headline": "MSR được vinh danh trong Top 100 Sao Vàng Đất Việt 2026"
     },
     {
       "symbol": "VNM",
@@ -1585,7 +1585,7 @@
       "quant_criteria": "Dòng tiền kinh doanh đều đặn, tỷ lệ chi trả cổ tức tiền mặt cao, tính phòng thủ cao trong pha gấu.",
       "news_status": "THÔNG TIN ỔN ĐỊNH",
       "news_badge": "neutral",
-      "latest_headline": "Chân dung nữ ứng viên thay thế CEO Mai Kiều Liên tại Vinamilk"
+      "latest_headline": "Vinamilk chính thức chốt ngày miễn nhiệm Tổng Giám đốc Mai Kiều Liên"
     },
     {
       "symbol": "DGC",
@@ -1709,7 +1709,7 @@
           "news_badge": "pos",
           "news_headline": "Con dâu tỷ phú Hồ Hùng Anh rời ghế Tổng Giám đốc Masterise Retail Hà Nội",
           "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
-          "news_score": 0.1
+          "news_score": 0.09
         },
         {
           "symbol": "MSN",
@@ -1734,7 +1734,7 @@
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 19) | Phân kỳ động lượng dương MACD/RSI",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Từ cột mốc Huân chương Lao động hạng Nhất, Masan hướng đến chặng đường phát triển mới",
+          "news_headline": "MSR được vinh danh trong Top 100 Sao Vàng Đất Việt 2026",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -1803,7 +1803,7 @@
           "news_badge": "pos",
           "news_headline": "Con dâu tỷ phú Hồ Hùng Anh rời ghế Tổng Giám đốc Masterise Retail Hà Nội",
           "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
-          "news_score": 0.1
+          "news_score": 0.09
         },
         {
           "symbol": "MSN",
@@ -1828,7 +1828,7 @@
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 19) | Phân kỳ động lượng dương MACD/RSI",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Từ cột mốc Huân chương Lao động hạng Nhất, Masan hướng đến chặng đường phát triển mới",
+          "news_headline": "MSR được vinh danh trong Top 100 Sao Vàng Đất Việt 2026",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -1909,7 +1909,7 @@
           "news_badge": "pos",
           "news_headline": "Con dâu tỷ phú Hồ Hùng Anh rời ghế Tổng Giám đốc Masterise Retail Hà Nội",
           "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
-          "news_score": 0.1
+          "news_score": 0.09
         },
         {
           "symbol": "MSN",
@@ -1934,7 +1934,7 @@
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 19) | Phân kỳ động lượng dương MACD/RSI",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Từ cột mốc Huân chương Lao động hạng Nhất, Masan hướng đến chặng đường phát triển mới",
+          "news_headline": "MSR được vinh danh trong Top 100 Sao Vàng Đất Việt 2026",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -2001,7 +2001,7 @@
           "technical_signal": "ĐẢO CHIỀU PHÂN KỲ | Hồi phục từ vùng quá bán kỹ thuật (RSI 19) | Phân kỳ động lượng dương MACD/RSI",
           "news_status": "THÔNG TIN ỔN ĐỊNH",
           "news_badge": "neutral",
-          "news_headline": "Từ cột mốc Huân chương Lao động hạng Nhất, Masan hướng đến chặng đường phát triển mới",
+          "news_headline": "MSR được vinh danh trong Top 100 Sao Vàng Đất Việt 2026",
           "news_action": "Duy trì tỷ trọng khuyến nghị",
           "news_score": 0.0
         },
@@ -2057,7 +2057,7 @@
           "news_badge": "pos",
           "news_headline": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
           "news_action": "Ưu tiên giải ngân / Đón sóng thông tin",
-          "news_score": 0.08
+          "news_score": 0.09
         },
         {
           "symbol": "MBB",
