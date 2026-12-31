@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 16:39:52",
+  "last_updated": "2026-12-31 08:50:57",
   "deployment_date": "2026-01-01",
   "positions": {
     "AI_Advisor_BenBi_3M": [],
@@ -9,9 +9,9 @@
         "shares": 112396600,
         "entry_price": 32.39,
         "entry_date": "2026-09-10",
-        "current_price": 18.2,
-        "holding_days": 78,
-        "current_return_pct": -43.81,
+        "current_price": 18.35,
+        "holding_days": 79,
+        "current_return_pct": -43.35,
         "weight_pct": 28.6,
         "sector": "Banking"
       },
@@ -21,7 +21,7 @@
         "entry_price": 70.77,
         "entry_date": "2026-10-02",
         "current_price": 61.9,
-        "holding_days": 62,
+        "holding_days": 63,
         "current_return_pct": -12.53,
         "weight_pct": 30.7,
         "sector": "Consumer"
@@ -31,9 +31,9 @@
         "shares": 46658000,
         "entry_price": 78.88,
         "entry_date": "2026-10-02",
-        "current_price": 66.9,
-        "holding_days": 62,
-        "current_return_pct": -15.19,
+        "current_price": 65.5,
+        "holding_days": 63,
+        "current_return_pct": -16.96,
         "weight_pct": 30.5,
         "sector": "Energy"
       }
@@ -44,9 +44,9 @@
         "shares": 89745100,
         "entry_price": 32.4,
         "entry_date": "2026-09-10",
-        "current_price": 18.2,
-        "holding_days": 78,
-        "current_return_pct": -43.83,
+        "current_price": 18.35,
+        "holding_days": 79,
+        "current_return_pct": -43.36,
         "weight_pct": 28.6,
         "sector": "Banking"
       },
@@ -56,7 +56,7 @@
         "entry_price": 70.77,
         "entry_date": "2026-10-02",
         "current_price": 61.9,
-        "holding_days": 62,
+        "holding_days": 63,
         "current_return_pct": -12.53,
         "weight_pct": 30.7,
         "sector": "Consumer"
@@ -66,9 +66,9 @@
         "shares": 33095000,
         "entry_price": 78.88,
         "entry_date": "2026-10-02",
-        "current_price": 66.9,
-        "holding_days": 62,
-        "current_return_pct": -15.19,
+        "current_price": 65.5,
+        "holding_days": 63,
+        "current_return_pct": -16.96,
         "weight_pct": 27.1,
         "sector": "Energy"
       }
@@ -79,9 +79,9 @@
         "shares": 98002300,
         "entry_price": 32.39,
         "entry_date": "2026-09-10",
-        "current_price": 18.2,
-        "holding_days": 78,
-        "current_return_pct": -43.81,
+        "current_price": 18.35,
+        "holding_days": 79,
+        "current_return_pct": -43.35,
         "weight_pct": 28.6,
         "sector": "Banking"
       },
@@ -91,7 +91,7 @@
         "entry_price": 70.77,
         "entry_date": "2026-10-02",
         "current_price": 61.9,
-        "holding_days": 62,
+        "holding_days": 63,
         "current_return_pct": -12.53,
         "weight_pct": 30.7,
         "sector": "Consumer"
@@ -101,9 +101,9 @@
         "shares": 40680800,
         "entry_price": 78.88,
         "entry_date": "2026-10-02",
-        "current_price": 66.9,
-        "holding_days": 62,
-        "current_return_pct": -15.19,
+        "current_price": 65.5,
+        "holding_days": 63,
+        "current_return_pct": -16.96,
         "weight_pct": 30.5,
         "sector": "Energy"
       }
@@ -115,7 +115,7 @@
         "entry_price": 75.28,
         "entry_date": "2026-10-07",
         "current_price": 61.9,
-        "holding_days": 59,
+        "holding_days": 60,
         "current_return_pct": -17.77,
         "weight_pct": 19.6,
         "sector": "Consumer"
@@ -125,9 +125,9 @@
         "shares": 19558100,
         "entry_price": 76.98,
         "entry_date": "2026-10-07",
-        "current_price": 65.3,
-        "holding_days": 59,
-        "current_return_pct": -15.17,
+        "current_price": 65.2,
+        "holding_days": 60,
+        "current_return_pct": -15.3,
         "weight_pct": 19.5,
         "sector": "Retail"
       },
@@ -136,9 +136,9 @@
         "shares": 26294000,
         "entry_price": 57.26,
         "entry_date": "2026-10-07",
-        "current_price": 44.35,
-        "holding_days": 59,
-        "current_return_pct": -22.55,
+        "current_price": 45.25,
+        "holding_days": 60,
+        "current_return_pct": -20.97,
         "weight_pct": 19.6,
         "sector": "Banking"
       },
@@ -148,7 +148,7 @@
         "entry_price": 19.12,
         "entry_date": "2026-10-07",
         "current_price": 17.0,
-        "holding_days": 59,
+        "holding_days": 60,
         "current_return_pct": -11.09,
         "weight_pct": 19.6,
         "sector": "Banking"
@@ -159,7 +159,7 @@
         "entry_price": 20.67,
         "entry_date": "2026-10-07",
         "current_price": 18.95,
-        "holding_days": 59,
+        "holding_days": 60,
         "current_return_pct": -8.32,
         "weight_pct": 19.6,
         "sector": "Banking"
